@@ -1,0 +1,1753 @@
+[
+    {
+        "customer_code": "6637000001",
+        "name": "PT Map Aktif Adiperkasa Tbk",
+        "short_name": "MAP",
+        "master_sheet_name": "MAP Sport",
+        "address": "MAP, Gedung Sahid Sudirman, Kav. 86, Lt. 26",
+        "stores": [
+            {
+                "store_code": "CX66",
+                "alias_codes": null,
+                "name": "CROCS - AEON Mall Deltamas Cikarang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AD41",
+                "alias_codes": null,
+                "name": "ADIDAS - Trans Studio Cibubur",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "LS11",
+                "alias_codes": null,
+                "name": "LEGO - Trans Studio Cibubur",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AX25",
+                "alias_codes": null,
+                "name": "ASICS - Trans Studio Cibubur",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PU36",
+                "alias_codes": null,
+                "name": "PUMA - Trans Studio Cibubur",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKR4",
+                "alias_codes": null,
+                "name": "SKECHERS - Duta Mall Palangkaraya",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CX2J",
+                "alias_codes": null,
+                "name": "CROCS - Duta Mall Palangkaraya",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "NEB2",
+                "alias_codes": null,
+                "name": "NEW BALANCE - Duta Mall Palangkaraya",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXA4",
+                "alias_codes": null,
+                "name": "CROCS - Roxy Square Jember",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CX2L",
+                "alias_codes": null,
+                "name": "CROCS - Trans Studio Mall Bali",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "LG48",
+                "alias_codes": null,
+                "name": "SMIGGLE - Trans Studio Mall Bandung",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXB3",
+                "alias_codes": null,
+                "name": "CROCS - The Park Sawangan City",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXA5",
+                "alias_codes": null,
+                "name": "CROCS - Diana Mall Papua",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYE7",
+                "alias_codes": null,
+                "name": "PAYLESS - Diana Mall Papua",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXC5",
+                "alias_codes": null,
+                "name": "CROCS - Superblok Cirebon",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSIG",
+                "alias_codes": null,
+                "name": "SPORT STATIONS - Terminal 1C Bandara Soetta",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXC9",
+                "alias_codes": null,
+                "name": "CROCS - Terminal 1C Bandara Soetta",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "NR74",
+                "alias_codes": null,
+                "name": "NEW ERA - Terminal 1C Bandara Soetta",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "LG46",
+                "alias_codes": null,
+                "name": "SMIGGLE - Bandara Kualanamu Medan",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "NR73",
+                "alias_codes": null,
+                "name": "NEW ERA - Bandara Kualamanu Medan",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ29",
+                "alias_codes": null,
+                "name": "FOOT LOCKER - TSM Cibubur",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKA2",
+                "alias_codes": null,
+                "name": "SKECHERS - TSM Cibubur",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXC3",
+                "alias_codes": null,
+                "name": "CROCS - PIK Avenue",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXC1",
+                "alias_codes": null,
+                "name": "CROCS - Festival Citylink Bandung",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "LG51",
+                "alias_codes": null,
+                "name": "SMIGGLE - Kota Kasablanka",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AD56",
+                "alias_codes": null,
+                "name": "ADIDAS - The Park Pejaten",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "LG45",
+                "alias_codes": null,
+                "name": "SMIGGLE - Grand Indonesia",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "LG19",
+                "alias_codes": null,
+                "name": "SMIGGLE - Plaza Ambarukmo (Jogja)",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSC3",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING - Mall Arion (Jaktim)",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSDZ",
+                "alias_codes": null,
+                "name": "SPORT STATION - Toserba Yogya Ciamis",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKT1",
+                "alias_codes": null,
+                "name": "SKECHERS - Terminal 1C Soetta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXC4",
+                "alias_codes": null,
+                "name": "CROCS - Metropolitan Bekasi",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "C120",
+                "alias_codes": null,
+                "name": "CLARKS - Grand Indonesia",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "EN02",
+                "alias_codes": null,
+                "name": "SAM EDELMAN - Senayan City",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CO01",
+                "alias_codes": null,
+                "name": "CAMPER - Pondok Indah Mall 2",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PU31",
+                "alias_codes": null,
+                "name": "PUMA - TSM Makasar",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSEA",
+                "alias_codes": null,
+                "name": "SPORT STATION - TSM Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "LG50",
+                "alias_codes": null,
+                "name": "SMIGGLE - Margo City Depok",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KE88",
+                "alias_codes": null,
+                "name": "BIRKENSTOCK - TSM Makasar",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXB4",
+                "alias_codes": null,
+                "name": "CROCS - Green Sedayu Daan Mogot",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AD60",
+                "alias_codes": null,
+                "name": "ADIDAS - Kualanamu Medan",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYE8",
+                "alias_codes": null,
+                "name": "PAYLESS - The Kings Bandung",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYF9",
+                "alias_codes": null,
+                "name": "PAYLESS - Trans Icon Surabaya",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KSB9",
+                "alias_codes": null,
+                "name": "KIDS STATION - Big Mall Samarinda",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "A707",
+                "alias_codes": null,
+                "name": "ANTA - Margo City Depok",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKT2",
+                "alias_codes": null,
+                "name": "SKECHERS - Pasific Tegal",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXA2",
+                "alias_codes": null,
+                "name": "CROCS - Manokwari City Mall",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKR7",
+                "alias_codes": null,
+                "name": "SKECHERS - Living Plaza Jababeka",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSHT",
+                "alias_codes": null,
+                "name": "SPORT STATION - Living Plaza Jababeka",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKM9",
+                "alias_codes": null,
+                "name": "SKECHERS - TSM Bali",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS8N",
+                "alias_codes": "KE90",
+                "name": "SPORT STATION - TSM Bali = BIRKENSTOCK - Ubud Bali",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS8J",
+                "alias_codes": null,
+                "name": "SPORT STATION - Transmart Bali",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PS95",
+                "alias_codes": null,
+                "name": "PLANET SPORT - Tunjungan Plaza Surabaya",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSEX",
+                "alias_codes": null,
+                "name": "SPORT STATION - Mall Of Indonesia",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYG1",
+                "alias_codes": null,
+                "name": "PAYLESS - Basko Mall Padang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KE75",
+                "alias_codes": null,
+                "name": "BIRKENSTOCK - Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KSP2",
+                "alias_codes": null,
+                "name": "KIDS STATION - Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FX01",
+                "alias_codes": null,
+                "name": "FASHIONS FOOTWEAR - Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PR34",
+                "alias_codes": null,
+                "name": "PLANET REEBOK - Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "NE50",
+                "alias_codes": null,
+                "name": "NEW BALANCE - Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSDG",
+                "alias_codes": null,
+                "name": "SPORT STATION - Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "BCFE",
+                "alias_codes": null,
+                "name": "LEGO - Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKI6",
+                "alias_codes": null,
+                "name": "SKECHERS - Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "HO16",
+                "alias_codes": null,
+                "name": "HOKA - Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ34",
+                "alias_codes": "WW01",
+                "name": "FOOT LOCKER - Grand East Karawang = SPORT WAREHOUSE Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AF76",
+                "alias_codes": null,
+                "name": "THE ATHLETE FOOT - Mall Panakkukang Makassar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSHY",
+                "alias_codes": null,
+                "name": "SPORT STATION - Central Plaza Samarinda",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PU56",
+                "alias_codes": null,
+                "name": "PUMA - The Park Pejaten",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "BZ6W",
+                "alias_codes": null,
+                "name": "BAZAR SPORT - Galeria Mall Banjarmasin",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KSR9",
+                "alias_codes": null,
+                "name": "KID STATION - Summarecon Mall Bekasi 2",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKR3",
+                "alias_codes": null,
+                "name": "SKECHERS - Summarecon Mall Bekasi 2",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "IZ09",
+                "alias_codes": null,
+                "name": "SPORT DIRECT - Summarecon Mall Bekasi 2",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ47",
+                "alias_codes": null,
+                "name": "FOOT LOCKER - Summarecon Mall Bekasi 2",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ45",
+                "alias_codes": null,
+                "name": "FOOT LOCKER - Mall Ratu Indah Makasar",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PY35",
+                "alias_codes": null,
+                "name": "PAYLESS - Supermall Karawaci",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKE7",
+                "alias_codes": null,
+                "name": "SKECHERS - Duta Mall Banjarmasin",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYG4",
+                "alias_codes": null,
+                "name": "PAYLESS - The Park Sawangan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKR9",
+                "alias_codes": null,
+                "name": "SKECHERS - Festival Citylink Bandung",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SA26",
+                "alias_codes": null,
+                "name": "STACCATO - Living Plaza Balikpapan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AF77",
+                "alias_codes": null,
+                "name": "ATHLETE FOOT - Kota Kasablanka",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "HO14",
+                "alias_codes": null,
+                "name": "HOKA - Kota Kasablanka",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RS42",
+                "alias_codes": null,
+                "name": "ROYAL SPROTING HOUSE - Matahari Lubuk Linggau",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RS84",
+                "alias_codes": null,
+                "name": "ROYAL SPROTING HOUSE - Central Plaza Lampung",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS8A",
+                "alias_codes": null,
+                "name": "SPORT STATION - Ramayana Panbil Batam",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSA5",
+                "alias_codes": null,
+                "name": "SPORT STATION - Ramayana Jambi",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSC0",
+                "alias_codes": null,
+                "name": "SPORT STATION - Chandra Teluk Betung",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSCP",
+                "alias_codes": null,
+                "name": "SPORT STATION - Pentacity Balikpapan",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSDY",
+                "alias_codes": null,
+                "name": "SPORT STATION - Ramayana Siantar",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSEF",
+                "alias_codes": null,
+                "name": "SPORT STATION - Ramayana Garut",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "HO25",
+                "alias_codes": null,
+                "name": "HOKA - TSM Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AD65",
+                "alias_codes": null,
+                "name": "ADIDAS - Terminal 1C Soetta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "IZ01",
+                "alias_codes": null,
+                "name": "SPORT DIRECT - Kota Kasablanka",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SK65",
+                "alias_codes": null,
+                "name": "SKECHERS - Bandara Kualanamu Medan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ50",
+                "alias_codes": null,
+                "name": "FOOT LOCKER - Epicentrum Mall Lombok",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ51",
+                "alias_codes": null,
+                "name": "FOOT LOCKER - Mall SKA Pekanbaru",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSIQ",
+                "alias_codes": null,
+                "name": "SPORT STATION - Bogor Trade Mall",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSIK",
+                "alias_codes": null,
+                "name": "SPORTS STATION - Trans Icon Mall Surabaya",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYG6",
+                "alias_codes": null,
+                "name": "PAYLESS - Metropolitan Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYE9",
+                "alias_codes": null,
+                "name": "PAYLESS - Ciputra Tangerang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "NE61",
+                "alias_codes": null,
+                "name": "NEW BALANCE - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CVC8",
+                "alias_codes": null,
+                "name": "CONVERSE - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSEI",
+                "alias_codes": null,
+                "name": "SPORT STATION - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KSP7",
+                "alias_codes": null,
+                "name": "KIDS STATION - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "ED51",
+                "alias_codes": null,
+                "name": "STEVE MAIDEN - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKK5",
+                "alias_codes": null,
+                "name": "SKECHERS - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KE78",
+                "alias_codes": null,
+                "name": "BIRKENSTOCK - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RS20",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE MDS - Lippo Plaza Jambi",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RS53",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE - Matahari Mitra Malang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS9V",
+                "alias_codes": null,
+                "name": "SPORT STATION - Ramayana Bali",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSZ4",
+                "alias_codes": null,
+                "name": "SPORT STATION - Ramayana Cibitung",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSB7",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE MDS - SPX Palembang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS8F",
+                "alias_codes": null,
+                "name": "SPORT STATION - Pollux Cikarang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSCF",
+                "alias_codes": null,
+                "name": "SPORTS STATION - Tunjungan Plaza Surabaya",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PS09",
+                "alias_codes": null,
+                "name": "PLANET SPORTS - Pondok Indah Mall 1 Jakarta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSDB",
+                "alias_codes": null,
+                "name": "SPORTS STATION - Lippo Plaza Sidoarjo",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS9C",
+                "alias_codes": null,
+                "name": "SPORTS STATION - Deli Park Medan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "H003",
+                "alias_codes": null,
+                "name": "HOKA - Pondok Indah Mall 3 Jakarta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSFN",
+                "alias_codes": null,
+                "name": "SPORTS STATION - Plaza Ambarukmo",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CX48",
+                "alias_codes": null,
+                "name": "CROCS - Terminal 3 Bandara Soetta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KSN9",
+                "alias_codes": null,
+                "name": "KIDS STATION - Terminal 3 Bandara Soetta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KE70",
+                "alias_codes": null,
+                "name": "BIRKENSTOCK - Terminal 3 Bandara Soetta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "NR24",
+                "alias_codes": null,
+                "name": "NEW ERA - Terminal 3 Bandara Soetta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKH7",
+                "alias_codes": null,
+                "name": "SKECHERS - Terminal 3 Bandara Soetta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SA68",
+                "alias_codes": null,
+                "name": "STACCATO - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "LS07",
+                "alias_codes": null,
+                "name": "LEGO - Pakuwon Mall Jogja",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYD4",
+                "alias_codes": null,
+                "name": "PAYLESS - Paragon Sorong",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PS70",
+                "alias_codes": null,
+                "name": "PLANET SPORT - Central Park Jakbar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "BZ7L",
+                "alias_codes": null,
+                "name": "BAZZAR - Living World Pekan baru",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSFL",
+                "alias_codes": null,
+                "name": "SPORT STATION - Toserba Yogya Sukabumi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSFE",
+                "alias_codes": null,
+                "name": "SPORT STATION - Toserba Yogya Kuningan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KR1U",
+                "alias_codes": null,
+                "name": "TOYS RETAIL - Aeon Delta Mas Bekasi",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ31",
+                "alias_codes": null,
+                "name": "FOOTLOCKER - Ayani Mega Mall Pontianak",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CX2C",
+                "alias_codes": null,
+                "name": "CROCS - Mall Panakukkang Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSAV",
+                "alias_codes": null,
+                "name": "SPORT STATION - Trans Park Bintaro",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ53",
+                "alias_codes": null,
+                "name": "FOOTLOCKER - 23 Mall Semarang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKT5",
+                "alias_codes": null,
+                "name": "SKECHERS - 23 Mall Semarang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSIL",
+                "alias_codes": null,
+                "name": "SPORT STATION - 23 Mall Semarang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "H028",
+                "alias_codes": "SS2C",
+                "name": "HOKA - 23 Mall Semarang = SPORT STATION - Ruko Yosodipuro Solo",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KS52",
+                "alias_codes": "ITB1",
+                "name": "KIDS STATION - 23 Mall Semarang = IT Bandung 1",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYG2",
+                "alias_codes": null,
+                "name": "PAYLESS - 23 Mall Semarang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AX39",
+                "alias_codes": "ITB2",
+                "name": "ASICS - 23 Mall Semarang = IT Bandung 2",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CVF8",
+                "alias_codes": "BCGH",
+                "name": "CONVERSE - 23 Mall Semarang = BAZAR KIDS - Jogja City Mall",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "GH62",
+                "alias_codes": null,
+                "name": "GOLF HOUSE - 23 Mall Semarang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "ED67",
+                "alias_codes": null,
+                "name": "STEVE MAIDEN - 23 Mall Semarang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PS34",
+                "alias_codes": null,
+                "name": "PLANET SPORT - Pasific Place Jakarta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "BZ7M",
+                "alias_codes": null,
+                "name": "BAZAAR WORLD CUP - PRJ Kemayoran",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "A709",
+                "alias_codes": null,
+                "name": "ANTA - TSM Cibubur",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKS9",
+                "alias_codes": null,
+                "name": "SKECHERS - Grand Mall Maros",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CVG1",
+                "alias_codes": null,
+                "name": "CONVERSE - Panakukkang Mall Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "NI04",
+                "alias_codes": null,
+                "name": "NIKE - TSM Cibubur",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "DA03",
+                "alias_codes": null,
+                "name": "DIADORA - Ciputra Tangerang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKT8",
+                "alias_codes": null,
+                "name": "SKECHERS - The King Bandung",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ55",
+                "alias_codes": null,
+                "name": "FOOTLOCKER - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AF78",
+                "alias_codes": null,
+                "name": "THE ATHLETE FOOT - Duta Mall Palangkaraya",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AD62",
+                "alias_codes": null,
+                "name": "ADIDAS - TSM Bandung",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ52",
+                "alias_codes": null,
+                "name": "FOOTLOCKER - Manado Town Square",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSM1",
+                "alias_codes": null,
+                "name": "SPORT STATION - Toserba Yogya Tasikmalaya",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSA9",
+                "alias_codes": null,
+                "name": "ROYAL SPORT HOUSE - Big Mall Samarinda",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS4I",
+                "alias_codes": null,
+                "name": "SPORT STATION - Ramayan Rampak Balikpapan",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSC2",
+                "alias_codes": null,
+                "name": "ROYAL SPORT HOUSE - Duta Mall Banjarmasin",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSL7",
+                "alias_codes": null,
+                "name": "SPORT STATION - Ramayana Samarinda Baru",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSGB",
+                "alias_codes": null,
+                "name": "SPORT STATION - The Kings Bandung",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSD5",
+                "alias_codes": null,
+                "name": "ROYAL SPORT HOUSE - Mall Panakukkang Makasar",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "NE71",
+                "alias_codes": null,
+                "name": "NEW BALANCE - TSM Cibubur",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "ITHO1",
+                "alias_codes": null,
+                "name": "IT HO 1 - Sudirman Center Lt 19",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "ITHO2",
+                "alias_codes": null,
+                "name": "IT HO 2 - Sudirman Center Lt 19",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS4P",
+                "alias_codes": null,
+                "name": "SPORT STATION - Ramayana Central Plaza Mall Samarinda",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSBV",
+                "alias_codes": null,
+                "name": "SPORT STATION - Ramayana Pontianak",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "BZ6U",
+                "alias_codes": null,
+                "name": "BAZAR SPORT - Grand Mall Singkawang",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "UT04",
+                "alias_codes": null,
+                "name": "FLIF AND SLIDE - Discovery Mall Bali",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXE5",
+                "alias_codes": null,
+                "name": "CROCS - Discovery Mall Bali",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "ED71",
+                "alias_codes": null,
+                "name": "STEVE MADDEN - Bandara Kualanamu Medan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "DO60",
+                "alias_codes": null,
+                "name": "ALDO - Bandara Kualanamu Medan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "NI11",
+                "alias_codes": null,
+                "name": "NIKE - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CVH3",
+                "alias_codes": null,
+                "name": "CONVERSE - Bandara Sultan Hasanuddin Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKW4",
+                "alias_codes": null,
+                "name": "SKECHERS - Bandara Sultan Hasanuddin Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSKA",
+                "alias_codes": null,
+                "name": "SPORT STATION - Bandara Sultan Hasanuddin Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "NR81",
+                "alias_codes": null,
+                "name": "NEW ERA - Bandara Sultan Hasanuddin Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CXF7",
+                "alias_codes": null,
+                "name": "CROCS - Bandara Sultan Hasanuddin Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KST3",
+                "alias_codes": null,
+                "name": "KIDZ STATION - Bandara Sultan Hasanuddin Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKF7",
+                "alias_codes": null,
+                "name": "SKECHERS - LIVING WORLD PEKANBARU",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SK70",
+                "alias_codes": null,
+                "name": "SKECHERS - SOLO PARAGON",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "IK05",
+                "alias_codes": null,
+                "name": "SKECHERS KIDS - Q MALL BANJARBARU",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSC4",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE - MDS GRAGE MALL CIREBON",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "IK03",
+                "alias_codes": null,
+                "name": "SKECHERS KIDS - DUTA MALL BANJARMASIN",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKJ9",
+                "alias_codes": null,
+                "name": "SKECHERS - BATU TOWN SQUARE",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "IK02",
+                "alias_codes": null,
+                "name": "SKECHERS KIDS - MANADO TOWN SQUARE",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKM7",
+                "alias_codes": null,
+                "name": "SKECHERS - BUMI RAYA PONTIANAK",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKN3",
+                "alias_codes": null,
+                "name": "SKECHERS - SUZUYA ACEH",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKK8",
+                "alias_codes": null,
+                "name": "SKECHERS - Q MALL BANJARBARU",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS0C",
+                "alias_codes": null,
+                "name": "SPORT STATION - RAMAYANA PEKALONGAN",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKN7",
+                "alias_codes": null,
+                "name": "SKECHERS - PLAZA AMBARRUKMO",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSA3",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE - MDS KEDIRI LAND",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKM3",
+                "alias_codes": null,
+                "name": "SKECHERS - MALL JATILAND TERNATE",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS3C",
+                "alias_codes": null,
+                "name": "SPORT STATION - TOSERBA YOGYA CIREBON JUNCTION",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS3P",
+                "alias_codes": null,
+                "name": "SPORT STATION - PASAR ATOM MALL SURABAYA",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSC7",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE - MDS AMBON PLAZA",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SKN1",
+                "alias_codes": null,
+                "name": "SKECHERS - GORONTALO MALL",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "IK01",
+                "alias_codes": null,
+                "name": "SKECHERS KIDS - TRANS STUDIO MAKASSAR",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSC8",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE - (SIS) ROYAL PLAZA SURABAYA",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PY14",
+                "alias_codes": null,
+                "name": "PAYLESS - MDS DUTA MALL BANJARMASIN",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSD6",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE - MDS MEGAMALL A YANI PONTIANAK",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSD8",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE - MDS SIDOARJO TOWN SQUARE",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSGT",
+                "alias_codes": null,
+                "name": "SPORTS STATION - MANOKWARI CITY MALL",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSCB",
+                "alias_codes": null,
+                "name": "SPORTS STATION - TOSERBA YOGYA TEGAL",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SS9I",
+                "alias_codes": null,
+                "name": "SPORTS STATION - TOSERBA YOGYA MAJALENGKA",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RS85",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE - MDS CIREBON SUPERBLOCK",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "RSA1",
+                "alias_codes": null,
+                "name": "ROYAL SPORTING HOUSE - MDS EPICENTRUM MALL LOMBOK",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSBT",
+                "alias_codes": null,
+                "name": "SPORTS STATION - RAMAYANA KUPANG",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AD82",
+                "alias_codes": null,
+                "name": "ADIDAS - Bandara Sultan Hasanuddin Makasar",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSJJ",
+                "alias_codes": null,
+                "name": "SPORTS STATION - SUN CITY MADIUN",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SSID",
+                "alias_codes": null,
+                "name": "SPORT STATION - Bandara kualanamu Medan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PU34",
+                "alias_codes": null,
+                "name": "PUMA - Bandara kualanamu Medan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "CV64",
+                "alias_codes": null,
+                "name": "CONVERSE - Bandara kualanamu Medan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KSB0",
+                "alias_codes": null,
+                "name": "KIDZ STATION - Bandara kualanamu Medan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "WHCL",
+                "alias_codes": null,
+                "name": "Warehouse Cella Bogor",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "AD86",
+                "alias_codes": null,
+                "name": "ADIDAS - Citylink Bandung",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            }
+        ]
+    },
+    {
+        "customer_code": "6637000002",
+        "name": "PT Map FTL Adiperkasa",
+        "short_name": "FTL",
+        "master_sheet_name": "FTL",
+        "address": "MAP, Gedung Sahid Sudirman, Kav. 86, Lt. 26 (MAP FTL Adi Perkasa)",
+        "stores": [
+            {
+                "store_code": "FQ29",
+                "alias_codes": null,
+                "name": "FOOT LOCKER - TSM Cibubur",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ34",
+                "alias_codes": "WW01",
+                "name": "FOOT LOCKER - Grand East Karawang = SPORT WAREHOUSE Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ47",
+                "alias_codes": null,
+                "name": "FOOT LOCKER - Summarecon Mall Bekasi 2",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ45",
+                "alias_codes": null,
+                "name": "FOOT LOCKER - Mall Ratu Indah Makasar",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ50",
+                "alias_codes": null,
+                "name": "FOOT LOCKER -  Epicentrum Mall Lombok",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ51",
+                "alias_codes": null,
+                "name": "FOOT LOCKER - Mall SKA Pekanbaru",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ31",
+                "alias_codes": null,
+                "name": "FOOTLOCKER - Ayani Mega Mall Pontianak",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ53",
+                "alias_codes": null,
+                "name": "FOOTLOCKER - 23 Mall Semarang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ55",
+                "alias_codes": null,
+                "name": "FOOTLOCKER - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "FQ52",
+                "alias_codes": null,
+                "name": "FOOTLOCKER - Manado Town Square",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            }
+        ]
+    },
+    {
+        "customer_code": "6637000003",
+        "name": "PT Mitra Gaya Indah",
+        "short_name": "MGI",
+        "master_sheet_name": "MGI",
+        "address": "MAP, Gedung Sahid Sudirman, Kav. 86, Lt. 26 (PT Mitra Gaya Indah)",
+        "stores": [
+            {
+                "store_code": "KE88",
+                "alias_codes": null,
+                "name": "BIRKENSTOCK - TSM Makasar",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KE90",
+                "alias_codes": null,
+                "name": "BIRKENSTOCK - Ubud Bali",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KE75",
+                "alias_codes": null,
+                "name": "BIRKENSTOCK - Grand East Karawang",
+                "monthly_quota": "50 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SA26",
+                "alias_codes": null,
+                "name": "STACCATO - Living Plaza Balikpapan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KE78",
+                "alias_codes": null,
+                "name": "BIRKENSTOCK - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "KE70",
+                "alias_codes": null,
+                "name": "BIRKENSTOCK - Terminal 3 Bandara Soetta",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "SA68",
+                "alias_codes": null,
+                "name": "STACCATO - Aeon Delta Mas Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            }
+        ]
+    },
+    {
+        "customer_code": "6637000004",
+        "name": "PT Perseroan Terbatas Badan Putra Agung Lestari",
+        "short_name": "PAL",
+        "master_sheet_name": "PAL",
+        "address": "MAP, Gedung Sahid Sudirman, Kav. 86, Lt. 26 (PT Putra Agung Lestari)",
+        "stores": [
+            {
+                "store_code": "PYE7",
+                "alias_codes": null,
+                "name": "PAYLESS - Diana Mall Papua",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYE8",
+                "alias_codes": null,
+                "name": "PAYLESS - The Kings Bandung",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYF9",
+                "alias_codes": null,
+                "name": "PAYLESS - Trans Icon Surabaya",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYG1",
+                "alias_codes": null,
+                "name": "PAYLESS - Basko Mall Padang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PY35",
+                "alias_codes": null,
+                "name": "PAYLESS - Supermall Karawaci",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYG4",
+                "alias_codes": null,
+                "name": "PAYLESS - The Park Sawangan",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYG6",
+                "alias_codes": null,
+                "name": "PAYLESS - Metropolitan Bekasi",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYE9",
+                "alias_codes": null,
+                "name": "PYE9 PAYLESS - Ciputra Tangerang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYD4",
+                "alias_codes": null,
+                "name": "PAYLESS - Paragon Sorong",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PYG2",
+                "alias_codes": null,
+                "name": "PAYLESS - 23 Mall Semarang",
+                "monthly_quota": "100 Gb",
+                "notes": null
+            },
+            {
+                "store_code": "PY14",
+                "alias_codes": null,
+                "name": "PY14 PAYLESS - MDS DUTA MALL BANJARMASIN",
+                "monthly_quota": "30 Gb",
+                "notes": null
+            }
+        ]
+    }
+]
