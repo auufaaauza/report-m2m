@@ -12,6 +12,7 @@ class DatabaseSeeder extends Seeder
             AdminSeeder::class,
             CategoryAndRuleSeeder::class,
             CustomerAndStoreSeeder::class,
+            MapImeiSeeder::class,
         ]);
     }
 }

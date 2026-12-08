@@ -1,0 +1,1966 @@
+{
+    "items":  [
+                  {
+                      "store_code":  "CX66",
+                      "serial_number_modem":  "NBCHAC90KP4C700791",
+                      "imei":  "864414041323021",
+                      "mac_address":  "FC83C614008C",
+                      "is_new_store":  false,
+                      "name":  "CROCS - AEON Mall Deltamas Cikarang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "AD41",
+                      "serial_number_modem":  "NBCHAC90KP4C700821",
+                      "imei":  "864414041328145",
+                      "mac_address":  "FC83C61400C8",
+                      "is_new_store":  false,
+                      "name":  "ADIDAS - Trans Studio Cibubur",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "LS11",
+                      "serial_number_modem":  "NBCHAC90KP4C700251",
+                      "imei":  "864414041311703",
+                      "mac_address":  "FC83C613FC54",
+                      "is_new_store":  false,
+                      "name":  "LEGO - Trans Studio Cibubur",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "AX25",
+                      "serial_number_modem":  "NBCHAC90KP4C700145",
+                      "imei":  "864414041310101",
+                      "mac_address":  "FC83C613FB80",
+                      "is_new_store":  false,
+                      "name":  "ASICS - Trans Studio Cibubur",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PU36",
+                      "serial_number_modem":  "NBCHAC90KP4C700649",
+                      "imei":  "864414041322403",
+                      "mac_address":  "FC83C613FF70",
+                      "is_new_store":  false,
+                      "name":  "PUMA - Trans Studio Cibubur",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKR4",
+                      "serial_number_modem":  "NBCHAC90KP4C700766",
+                      "imei":  "864414041312040",
+                      "mac_address":  "FC83C614005A",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Duta Mall Palangkaraya",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CX2J",
+                      "serial_number_modem":  "NBCHAC90KP4C700703",
+                      "imei":  "864414041311521",
+                      "mac_address":  "FC83C613FFDC",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Duta Mall Palangkaraya",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "NEB2",
+                      "serial_number_modem":  "NBCHAC90KP4C700336",
+                      "imei":  "864414041316801",
+                      "mac_address":  "FC83C613FCFE",
+                      "is_new_store":  false,
+                      "name":  "NEW BALANCE  - Duta Mall Palangkaraya",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CXA4",
+                      "serial_number_modem":  "NBCHAC90KP4C700464",
+                      "imei":  "864414041313329",
+                      "mac_address":  "FC83C613FDFE",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Roxy Square Jember",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "CX2L",
+                      "serial_number_modem":  "NBCHAC90KP4C701011",
+                      "imei":  "864414041326560",
+                      "mac_address":  "FC83C6140244",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Trans Studio Mall Bali",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "LG48",
+                      "serial_number_modem":  "NBCHAC90KP4C700641",
+                      "imei":  "864414041316363",
+                      "mac_address":  "FC83C613FF60",
+                      "is_new_store":  false,
+                      "name":  "SMIGGLE - Trans Studio Mall Bandung",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "CXB3",
+                      "serial_number_modem":  "NBCHAC90KP4C700455",
+                      "imei":  "864414041320084",
+                      "mac_address":  "FC83C613FDEC",
+                      "is_new_store":  false,
+                      "name":  "CROCS - The Park Sawangan City",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "CXA5",
+                      "serial_number_modem":  "NBCHAC90KP4C700581",
+                      "imei":  "864414041311588",
+                      "mac_address":  "FC83C613FEE8",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Diana Mall Papua",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "PYE7",
+                      "serial_number_modem":  "NBCHAC90KP4C700592",
+                      "imei":  "864414041326743",
+                      "mac_address":  "FC83C613FEFE",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - Diana Mall Papua",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CXC5",
+                      "serial_number_modem":  "NBCHAC90KP4C700457",
+                      "imei":  "864414041326628",
+                      "mac_address":  "FC83C613FDF0",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Superblok Cirebon",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSIG",
+                      "serial_number_modem":  "NBCHAC90KP4C700756",
+                      "imei":  "864414041325729",
+                      "mac_address":  "FC83C6140046",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATIONS - Terminal 1C Bandara Soetta",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "CXC9",
+                      "serial_number_modem":  "NBCHAC90KP4C700086",
+                      "imei":  "864414041311026",
+                      "mac_address":  "FC83C613FB0A",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Terminal 1C Bandara Soetta",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "NR74",
+                      "serial_number_modem":  "NBCHAC90KP4C700613",
+                      "imei":  "864414041318583",
+                      "mac_address":  "FC83C613FF28",
+                      "is_new_store":  false,
+                      "name":  "NEW ERA - Terminal 1C Bandara Soetta",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "LG46",
+                      "serial_number_modem":  "NBCHAC90KP4C700313",
+                      "imei":  "864414041310721",
+                      "mac_address":  "FC83C613FCD0",
+                      "is_new_store":  false,
+                      "name":  "SMIGGLE - Bandara Kualanamu Medan",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "NR73",
+                      "serial_number_modem":  "NBCHAC90KP4C700475",
+                      "imei":  "864414041319706",
+                      "mac_address":  "FC83C613FE14",
+                      "is_new_store":  false,
+                      "name":  "NEW ERA - Bandara Kualamanu Medan",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "FQ29",
+                      "serial_number_modem":  "NBCHAC90KP4C700733",
+                      "imei":  "864414041315365",
+                      "mac_address":  "FC83C6140018",
+                      "is_new_store":  false,
+                      "name":  "FOOT LOCKER - TSM Cibubur",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKA2",
+                      "serial_number_modem":  "NBCHAC90KP4C700093",
+                      "imei":  "864414041320142",
+                      "mac_address":  "FC83C613FB18",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - TSM Cibubur",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CXC3",
+                      "serial_number_modem":  "NBCHAC90KP4C700952",
+                      "imei":  "864414041329481",
+                      "mac_address":  "FC83C61401CE",
+                      "is_new_store":  false,
+                      "name":  "CROCS - PIK Avenue",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "CXC1",
+                      "serial_number_modem":  "NBCHAC90KP4C700180",
+                      "imei":  "864414041316942",
+                      "mac_address":  "FC83C613FBC6",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Festival Citylink Bandung",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "LG51",
+                      "serial_number_modem":  "NBCHAC90KP4C700375",
+                      "imei":  "864414041327428",
+                      "mac_address":  "FC83C613FD4C",
+                      "is_new_store":  false,
+                      "name":  "SMIGGLE - Kota Kasablanka",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "AD56",
+                      "serial_number_modem":  "NBCHAC90KP4C700593",
+                      "imei":  "864414041328061",
+                      "mac_address":  "FC83C613FF00",
+                      "is_new_store":  false,
+                      "name":  "ADIDAS - The Park Pejaten",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "LG45",
+                      "serial_number_modem":  "NBCHAC90KP4C700909",
+                      "imei":  "864414041324623",
+                      "mac_address":  "FC83C6140178",
+                      "is_new_store":  false,
+                      "name":  "SMIGGLE - Grand Indonesia",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "LG19",
+                      "serial_number_modem":  "NBCHAC90KP4C700497",
+                      "imei":  "864414041327683",
+                      "mac_address":  "FC83C613FE40",
+                      "is_new_store":  false,
+                      "name":  "SMIGGLE - Plaza Ambarukmo (Jogja)",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "RSC3",
+                      "serial_number_modem":  "NBCHAC90KP4C700050",
+                      "imei":  "864414041315860",
+                      "mac_address":  "FC83C613FAC2",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING - Mall Arion (Jaktim)",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSDZ",
+                      "serial_number_modem":  "NBCHAC90KP4C701029",
+                      "imei":  "864414041312180",
+                      "mac_address":  "FC83C6140268",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Toserba Yogya Ciamis",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SKT1",
+                      "serial_number_modem":  "NBCHAC90KP4C700919",
+                      "imei":  "864414041326206",
+                      "mac_address":  "FC83C614018C",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Terminal 1C Soetta",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CXC4",
+                      "serial_number_modem":  "NBCHAC90KP4C700333",
+                      "imei":  "864414041326941",
+                      "mac_address":  "FC83C613FD96",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Metropolitan Bekasi",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "C120",
+                      "serial_number_modem":  "NBCHAC90KP4C700349",
+                      "imei":  "864414041327246",
+                      "mac_address":  "FC83C613FD18",
+                      "is_new_store":  false,
+                      "name":  "CLARKS - Grand Indonesia",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "EN02",
+                      "serial_number_modem":  "NBCHAC90KP4C700897",
+                      "imei":  "864414041320407",
+                      "mac_address":  "FC83C6140160",
+                      "is_new_store":  false,
+                      "name":  "SAM EDELMAN - Senayan City",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "CO01",
+                      "serial_number_modem":  "NBCHAC90KP4C700258",
+                      "imei":  "864414041325802",
+                      "mac_address":  "FC83C613FC62",
+                      "is_new_store":  false,
+                      "name":  "CAMPER - Pondok Indah Mall 2",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "PU31",
+                      "serial_number_modem":  "NBCHAC90KP4C700488",
+                      "imei":  "864414041321165",
+                      "mac_address":  "FC83C613FE2E",
+                      "is_new_store":  false,
+                      "name":  "PUMA - TSM Makasar",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSEA",
+                      "serial_number_modem":  "NBCHAC90KP4C700390",
+                      "imei":  "864414041319243",
+                      "mac_address":  "FC83C613FD6A",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - TSM Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "LG50",
+                      "serial_number_modem":  "NBCHAC90KP4C700522",
+                      "imei":  "864414041318005",
+                      "mac_address":  "FC83C613FE72",
+                      "is_new_store":  false,
+                      "name":  "SMIGGLE - Margo City Depok",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "KE88",
+                      "serial_number_modem":  "NBCHAC90KP4C700047",
+                      "imei":  "864414041329184",
+                      "mac_address":  "FC83C613FABC",
+                      "is_new_store":  false,
+                      "name":  "BIRKENSTOCK - TSM Makasar",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "CXB4",
+                      "serial_number_modem":  "NBCHAC90KP4C700122",
+                      "imei":  "864414041319326",
+                      "mac_address":  "FC83C613FB52",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Green Sedayu Daan Mogot",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "AD60",
+                      "serial_number_modem":  "NBCHAC90KP4C700978",
+                      "imei":  "864414041328806",
+                      "mac_address":  "FC83C6140202",
+                      "is_new_store":  false,
+                      "name":  "ADIDAS - Kualanamu Medan",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "PYE8",
+                      "serial_number_modem":  "NBCHAC90KP4C700941",
+                      "imei":  "864414041314160",
+                      "mac_address":  "FC83C61401B8",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - The Kings Bandung",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PYF9",
+                      "serial_number_modem":  "NBCHAC90KP4C700453",
+                      "imei":  "864414041310481",
+                      "mac_address":  "FC83C613FDE8",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - Trans Icon Surabaya",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "KSB9",
+                      "serial_number_modem":  "NBCHAC90KP4C700125",
+                      "imei":  "864414041323427",
+                      "mac_address":  "FC83C613FB58",
+                      "is_new_store":  false,
+                      "name":  "KIDS STATION - Big Mall Samarinda",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "A707",
+                      "serial_number_modem":  "NBCHAC90KP4C700409",
+                      "imei":  "864414041312842",
+                      "mac_address":  "FC83C613FD90",
+                      "is_new_store":  false,
+                      "name":  "ANTA - Margo City Depok",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SKT2",
+                      "serial_number_modem":  "NBCHAC90KP4C700782",
+                      "imei":  "864414041313527",
+                      "mac_address":  "FC83C614007A",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Pasific Tegal",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CXA2",
+                      "serial_number_modem":  "NBCHAC90KP4C700779",
+                      "imei":  "864414041317809",
+                      "mac_address":  "FC83C6140074",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Manokwari City Mall",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SKR7",
+                      "serial_number_modem":  "NBCHAC90KP4C700109",
+                      "imei":  "864414041326446",
+                      "mac_address":  "FC83C613FB38",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Living Plaza Jababeka",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSHT",
+                      "serial_number_modem":  "NBCHAC90KP4C700131",
+                      "imei":  "864414041326644",
+                      "mac_address":  "FC83C613FB64",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Living Plaza Jababeka",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKM9",
+                      "serial_number_modem":  "NBCHAC90KP4C700823",
+                      "imei":  "864414041315209",
+                      "mac_address":  "FC83C61400CC",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - TSM Bali",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SS8N",
+                      "serial_number_modem":  "NBCHAC90KP4C700594",
+                      "imei":  "864414041324284",
+                      "mac_address":  "FC83C613FF02",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - TSM Bali = BIRKENSTOCK - Ubud Bali",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SS8J",
+                      "serial_number_modem":  "NBCHAC90KP4C700753",
+                      "imei":  "864414041316520",
+                      "mac_address":  "FC83C6140040",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Transmart Bali",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "PS95",
+                      "serial_number_modem":  "NBCHAC90KP4C700257",
+                      "imei":  "864414041320506",
+                      "mac_address":  "FC83C613FC60",
+                      "is_new_store":  false,
+                      "name":  "PLANET SPORT - Tunjungan Plaza Surabaya",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSEX",
+                      "serial_number_modem":  "NBCHAC90KP4C700303",
+                      "imei":  "864414041329101",
+                      "mac_address":  "FC83C613FCBC",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Mall Of Indonesia",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PYG1",
+                      "serial_number_modem":  "NBCHAC90KP4C700016",
+                      "imei":  "864414041317668",
+                      "mac_address":  "FC83C613FA7E",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - Basko Mall Padang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "KE75",
+                      "serial_number_modem":  "NBCHAC90KP4C700769",
+                      "imei":  "864414041324789",
+                      "mac_address":  "FC83C6140060",
+                      "is_new_store":  false,
+                      "name":  "BIRKENSTOCK - Grand East Karawang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "KSP2",
+                      "serial_number_modem":  "NBCHAC90KP4C700107",
+                      "imei":  "864414041321306",
+                      "mac_address":  "FC83C613FB34",
+                      "is_new_store":  false,
+                      "name":  "KIDS STATION - Grand East Karawang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "FX01",
+                      "serial_number_modem":  "NBCHAC90KP4C701016",
+                      "imei":  "864414041314400",
+                      "mac_address":  "FC83C614024E",
+                      "is_new_store":  false,
+                      "name":  "FASHIONS FOOTWEAR - Grand East Karawang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "PR34",
+                      "serial_number_modem":  "NBCHAC90KP4C700005",
+                      "imei":  "864414041319748",
+                      "mac_address":  "FC83C613FA68",
+                      "is_new_store":  false,
+                      "name":  "PLANET REEBOK - Grand East Karawang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "NE50",
+                      "serial_number_modem":  "NBCHAC90KP4C700813",
+                      "imei":  "864414041318807",
+                      "mac_address":  "FC83C61400B8",
+                      "is_new_store":  false,
+                      "name":  "NEW BALANCE - Grand East Karawang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSDG",
+                      "serial_number_modem":  "NBCHAC90KP4C700347",
+                      "imei":  "864414041326065",
+                      "mac_address":  "FC83C613FD14",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Grand East Karawang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "BCFE",
+                      "serial_number_modem":  "NBCHAC90KP4C700124",
+                      "imei":  "864414041327766",
+                      "mac_address":  "FC83C613FB56",
+                      "is_new_store":  false,
+                      "name":  "LEGO - Grand East Karawang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SKI6",
+                      "serial_number_modem":  "NBCHAC90KP4C700041",
+                      "imei":  "864414041320647",
+                      "mac_address":  "FC83C613FAB0",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Grand East Karawang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "HO16",
+                      "serial_number_modem":  "NBCHAC90KP4C700412",
+                      "imei":  "864414041328509",
+                      "mac_address":  "FC83C613FD96",
+                      "is_new_store":  false,
+                      "name":  "HOKA - Grand East Karawang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "FQ34",
+                      "serial_number_modem":  "NBCHAC90KP4C700503",
+                      "imei":  "864414041320688",
+                      "mac_address":  "FC83C613FE4C",
+                      "is_new_store":  false,
+                      "name":  "FOOT LOCKER - Grand East Karawang = SPORT WAREHOUSE Grand East Karawang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "AF76",
+                      "serial_number_modem":  "NBCHAC90KP4C700324",
+                      "imei":  "864414041330026",
+                      "mac_address":  "FC83C613FCE6",
+                      "is_new_store":  false,
+                      "name":  "THE ATHLETE FOOT - Mall Panakkukang Makassar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSHY",
+                      "serial_number_modem":  "NBCHAC90KP4C700169",
+                      "imei":  "864414041320662",
+                      "mac_address":  "FC83C613FBB0",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Central Plaza Samarinda",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PU56",
+                      "serial_number_modem":  "NBCHAC90KP4C700734",
+                      "imei":  "864414041319383",
+                      "mac_address":  "FC83C614001A",
+                      "is_new_store":  false,
+                      "name":  "PUMA - The Park Pejaten",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "BZ6W",
+                      "serial_number_modem":  "NBCHAC90KP4C700298",
+                      "imei":  "864414041326149",
+                      "mac_address":  "FC83C613FCB2",
+                      "is_new_store":  false,
+                      "name":  "BAZAR SPORT - Galeria Mall Banjarmasin",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "KSR9",
+                      "serial_number_modem":  "NBCHAC90KP4C700417",
+                      "imei":  "864414041321348",
+                      "mac_address":  "FC83C613FDA0",
+                      "is_new_store":  false,
+                      "name":  "KID STATION - Summarecon Mall Bekasi 2",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SKR3",
+                      "serial_number_modem":  "NBCHAC90KP4C700216",
+                      "imei":  "864414041319946",
+                      "mac_address":  "FC83C613FC0E",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Summarecon Mall Bekasi 2",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "IZ09",
+                      "serial_number_modem":  "NBCHAC90KP4C700635",
+                      "imei":  "864414041320001",
+                      "mac_address":  "FC83C613FF54",
+                      "is_new_store":  false,
+                      "name":  "SPORT DIRECT - Summarecon Mall Bekasi 2",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "FQ47",
+                      "serial_number_modem":  "NBCHAC90KP4C700483",
+                      "imei":  "864414041319524",
+                      "mac_address":  "FC83C613FE24",
+                      "is_new_store":  false,
+                      "name":  "FOOT LOCKER - Summarecon Mall Bekasi 2",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "FQ45",
+                      "serial_number_modem":  "NBCHAC90KP4C700253",
+                      "imei":  "864414041316421",
+                      "mac_address":  "FC83C613FC58",
+                      "is_new_store":  false,
+                      "name":  "FOOT LOCKER - Mall Ratu Indah Makasar",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "PY35",
+                      "serial_number_modem":  "NBCHAC90KP4C700656",
+                      "imei":  "864414041311208",
+                      "mac_address":  "FC83C613FF7E",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - Supermall Karawaci",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKE7",
+                      "serial_number_modem":  "NBCHAC90KP4C700493",
+                      "imei":  "864414041311745",
+                      "mac_address":  "FC83C613FE38",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Duta Mall Banjarmasin",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "PYG4",
+                      "serial_number_modem":  "NBCHAC90KP4C700341",
+                      "imei":  "864414041320225",
+                      "mac_address":  "FC83C613FD08",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - The Park Sawangan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKR9",
+                      "serial_number_modem":  "NBCHAC90KP4C700714",
+                      "imei":  "864414041317841",
+                      "mac_address":  "FC83C613FFF2",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Festival Citylink Bandung",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SA26",
+                      "serial_number_modem":  "NBCHAC90KP4C700165",
+                      "imei":  "864414041319268",
+                      "mac_address":  "FC83C613FBA8",
+                      "is_new_store":  false,
+                      "name":  "STACCATO - Living Plaza Balikpapan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "AF77",
+                      "serial_number_modem":  "NBCHAC90KP4C700935",
+                      "imei":  "864414041319862",
+                      "mac_address":  "FC83C61401AC",
+                      "is_new_store":  false,
+                      "name":  "ATHLETE FOOT - Kota Kasablanka",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "HO14",
+                      "serial_number_modem":  "NBCHAC90KP4C701007",
+                      "imei":  "864414041312685",
+                      "mac_address":  "FC83C614023C",
+                      "is_new_store":  false,
+                      "name":  "HOKA - Kota Kasablanka",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "RS42",
+                      "serial_number_modem":  "NBCHAC90KP4C701013",
+                      "imei":  "864414041328400",
+                      "mac_address":  "FC83C6140248",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPROTING HOUSE - Matahari Lubuk Linggau",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "RS84",
+                      "serial_number_modem":  "NBCHAC90KP4C700737",
+                      "imei":  "864414041314426",
+                      "mac_address":  "FC83C6140020",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPROTING HOUSE - Central Plaza Lampung",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SS8A",
+                      "serial_number_modem":  "NBCHAC90KP4C700840",
+                      "imei":  "864414041311240",
+                      "mac_address":  "FC83C6L400EE",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Ramayana Panbil Batam",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSA5",
+                      "serial_number_modem":  "NBCHAC90KP4C700788",
+                      "imei":  "864414041327600",
+                      "mac_address":  "FC83C6140086",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Ramayana Jambi",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSC0",
+                      "serial_number_modem":  "NBCHAC90KP4C700889",
+                      "imei":  "864414041326321",
+                      "mac_address":  "FC83C61401S0",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Chandra Teluk Betung",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSCP",
+                      "serial_number_modem":  "NBCHAC90KP4C700135",
+                      "imei":  "864414041326982",
+                      "mac_address":  "FC83C613FB6C",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Pentacity Balikpapan",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSDY",
+                      "serial_number_modem":  "NBCHAC90KP4C700018",
+                      "imei":  "864414041326107",
+                      "mac_address":  "FC83C613FA82",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Ramayana Siantar",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSEF",
+                      "serial_number_modem":  "NBCHAC90KP4C700345",
+                      "imei":  "864414041328822",
+                      "mac_address":  "FC83C613FD10",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Ramayana Garut",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "HO25",
+                      "serial_number_modem":  "NBCHAC90KP4C700865",
+                      "imei":  "864414041321769",
+                      "mac_address":  "FC83C6140120",
+                      "is_new_store":  false,
+                      "name":  "HOKA - TSM Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "AD65",
+                      "serial_number_modem":  "NBCHAC90KP4C700372",
+                      "imei":  "864414041325661",
+                      "mac_address":  "FC83C613FD46",
+                      "is_new_store":  false,
+                      "name":  "ADIDAS - Terminal 1C Soetta",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "IZ01",
+                      "serial_number_modem":  "NBCHAC90KP4C700089",
+                      "imei":  "864414041316702",
+                      "mac_address":  "FC83C613FB10",
+                      "is_new_store":  false,
+                      "name":  "SPORT DIRECT - Kota Kasablanka",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SK65",
+                      "serial_number_modem":  "NBCHAC90KP59B00345",
+                      "imei":  "864414041335868",
+                      "mac_address":  "FC83C61545B0",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Bandara Kualanamu Medan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "FQ50",
+                      "serial_number_modem":  "NBCHAC90KP4C700617",
+                      "imei":  "864414041325307",
+                      "mac_address":  "FC83C613FF30",
+                      "is_new_store":  false,
+                      "name":  "FOOT LOCKER -  Epicentrum Mall Lombok",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "FQ51",
+                      "serial_number_modem":  "NBCHAC90KP4C700085",
+                      "imei":  "864414041325463",
+                      "mac_address":  "FC83C613FB08",
+                      "is_new_store":  false,
+                      "name":  "FOOT LOCKER - Mall SKA Pekanbaru",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSIQ",
+                      "serial_number_modem":  "NBCHAC90KP4C700565",
+                      "imei":  "864414041316504",
+                      "mac_address":  "FC83C613FEC8",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Bogor Trade Mall",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSIK",
+                      "serial_number_modem":  "NBCHAC90KP4C700008",
+                      "imei":  "864414041320423",
+                      "mac_address":  "FC83C613FA6E",
+                      "is_new_store":  false,
+                      "name":  "SPORTS STATION - Trans Icon Mall Surabaya",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "PYG6",
+                      "serial_number_modem":  "NBCHAC90KP4C700630",
+                      "imei":  "864414041326883",
+                      "mac_address":  "FC83C613FF4A",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - Metropolitan Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PYE9",
+                      "serial_number_modem":  "NBCHAC90KP4C700138",
+                      "imei":  "864414041325620",
+                      "mac_address":  "FC83C613FB72",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - Ciputra Tangerang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "NE61",
+                      "serial_number_modem":  "NBCHAC90KP4C700633",
+                      "imei":  "864414041317825",
+                      "mac_address":  "FC83C613FF50",
+                      "is_new_store":  false,
+                      "name":  "NEW BALANCE -  Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CVC8",
+                      "serial_number_modem":  "NBCHAC90KP4C700037",
+                      "imei":  "864414041322064",
+                      "mac_address":  "FC83C613FAA8",
+                      "is_new_store":  false,
+                      "name":  "CONVERSE - Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSEI",
+                      "serial_number_modem":  "NBCHAC90KP59B00352",
+                      "imei":  "864414041334606",
+                      "mac_address":  "FC83C61545BE",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION -  Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "KSP7",
+                      "serial_number_modem":  "NBCHAC90KP4C701028",
+                      "imei":  "864414041316967",
+                      "mac_address":  "FC83C6140266",
+                      "is_new_store":  false,
+                      "name":  "KIDS STATION -  Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "ED51",
+                      "serial_number_modem":  "NBCHAC90KP4C700603",
+                      "imei":  "864414041329804",
+                      "mac_address":  "FC83C613FF14",
+                      "is_new_store":  false,
+                      "name":  "STEVE MAIDEN - Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKK5",
+                      "serial_number_modem":  "NBCHAC90KP4C700354",
+                      "imei":  "864414041317643",
+                      "mac_address":  "FC83C613FD22",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "KE78",
+                      "serial_number_modem":  "NBCHAC90KP4C700350",
+                      "imei":  "864414041325885",
+                      "mac_address":  "FC83C613FD1A",
+                      "is_new_store":  false,
+                      "name":  "BIRKENSTOCK - Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "RS20",
+                      "serial_number_modem":  "NBCHAC90KP4C700353",
+                      "imei":  "864414041328228",
+                      "mac_address":  "FC83C613FD20",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE MDS - Lippo Plaza Jambi",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "RS53",
+                      "serial_number_modem":  "NBCHAC90KP4C700307",
+                      "imei":  "864414041317049",
+                      "mac_address":  "FC83C613FCC4",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE - Matahari Mitra Malang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SS9V",
+                      "serial_number_modem":  "NBCHAC90KP4C700344",
+                      "imei":  "864414041326081",
+                      "mac_address":  "FC83C613FD0E",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Ramayana Bali",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSZ4",
+                      "serial_number_modem":  "NBCHAC90KP4C700197",
+                      "imei":  "864414041315761",
+                      "mac_address":  "FC83C613FBE8",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Ramayana Cibitung",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "RSB7",
+                      "serial_number_modem":  "NBCHAC90KP4C700729",
+                      "imei":  "864414041314640",
+                      "mac_address":  "FC83C6140010",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE MDS - SPX Palembang",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SS8F",
+                      "serial_number_modem":  "NBCHAC90KP4C700818",
+                      "imei":  "864414041313741",
+                      "mac_address":  "FC83C61400C2",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Pollux Cikarang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSCF",
+                      "serial_number_modem":  "NBCHAC90KP4C700739",
+                      "imei":  "864414041321124",
+                      "mac_address":  "FC83C6140024",
+                      "is_new_store":  false,
+                      "name":  "SPORTS STATION - Tunjungan Plaza Surabaya",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PS09",
+                      "serial_number_modem":  "NBCHAC90KP4C700701",
+                      "imei":  "864414041322106",
+                      "mac_address":  "FC83C613FFD8",
+                      "is_new_store":  false,
+                      "name":  "PLANET SPORTS - Pondok Indah Mall 1 Jakarta",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSDB",
+                      "serial_number_modem":  "NBCHAC90KP4C700170",
+                      "imei":  "864414041327360",
+                      "mac_address":  "FC83C613FBB2",
+                      "is_new_store":  false,
+                      "name":  "SPORTS STATION - Lippo Plaza Sidoarjo",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SS9C",
+                      "serial_number_modem":  "NBCHAC90KP4C700882",
+                      "imei":  "864414041320845",
+                      "mac_address":  "FC83C6140142",
+                      "is_new_store":  false,
+                      "name":  "SPORTS STATION - Deli Park Medan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "H003",
+                      "serial_number_modem":  "NBCHAC90KP4C700632",
+                      "imei":  "864414041310820",
+                      "mac_address":  "FC83C613FF4E",
+                      "is_new_store":  false,
+                      "name":  "HOKA - Pondok Indah Mall 3 Jakarta",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSFN",
+                      "serial_number_modem":  "NBCHAC90KP4C700133",
+                      "imei":  "864414041327881",
+                      "mac_address":  "FC83C613FB68",
+                      "is_new_store":  false,
+                      "name":  "SPORTS STATION - Plaza Ambarukmo",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CX48",
+                      "serial_number_modem":  "NBCHAC90KP4C700940",
+                      "imei":  "864414041321942",
+                      "mac_address":  "FC83C61401B6",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Terminal 3 Bandara Soetta",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "KSN9",
+                      "serial_number_modem":  "NBCHAC90KP4C700995",
+                      "imei":  "864414041326008",
+                      "mac_address":  "FC83C6140224",
+                      "is_new_store":  false,
+                      "name":  "KIDS STATION - Terminal 3 Bandara Soetta",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "KE70",
+                      "serial_number_modem":  "NBCHAC90KP4C700863",
+                      "imei":  "864414041328103",
+                      "mac_address":  "FC83C614011C",
+                      "is_new_store":  false,
+                      "name":  "BIRKENSTOCK - Terminal 3 Bandara Soetta",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "NR24",
+                      "serial_number_modem":  "NBCHAC90KP4C700066",
+                      "imei":  "864414041311760",
+                      "mac_address":  "FC83C613FAE2",
+                      "is_new_store":  false,
+                      "name":  "NEW ERA - Terminal 3 Bandara Soetta",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKH7",
+                      "serial_number_modem":  "NBCHAC90KP4C700884",
+                      "imei":  "864414041316025",
+                      "mac_address":  "FC83C6140146",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Terminal 3 Bandara Soetta",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SA68",
+                      "serial_number_modem":  "NBCHAC90KP4C700903",
+                      "imei":  "864414041321629",
+                      "mac_address":  "FC83C614016C",
+                      "is_new_store":  false,
+                      "name":  "STACCATO - Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "LS07",
+                      "serial_number_modem":  "NBCHAC90KP4C700120",
+                      "imei":  "864414041328285",
+                      "mac_address":  "FC83C613FB4E",
+                      "is_new_store":  false,
+                      "name":  "LEGO - Pakuwon Mall Jogja",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PYD4",
+                      "serial_number_modem":  "NBCHAC90KP4C700485",
+                      "imei":  "864414041316983",
+                      "mac_address":  "FC83C613FE28",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - Paragon Sorong \u0026 SPORT STATION Paragon Sorong (2 store 1 M2M)",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PS70",
+                      "serial_number_modem":  "NBCHAC90KP4C700597",
+                      "imei":  "864414041316389",
+                      "mac_address":  "FC83C613FF08",
+                      "is_new_store":  false,
+                      "name":  "PLANET SPORT - Central Park Jakbar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "BZ7L",
+                      "serial_number_modem":  "NBCHAC90KP4C700705",
+                      "imei":  "864414041316843",
+                      "mac_address":  "FC83C613FFE0",
+                      "is_new_store":  false,
+                      "name":  "BAZZAR - Living World Pekan baru",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "SSFL",
+                      "serial_number_modem":  "NBCHAC90KP4C700243",
+                      "imei":  "864414041323385",
+                      "mac_address":  "FC83C613FC44",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Toserba Yogya Sukabumi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSFE",
+                      "serial_number_modem":  "NBCHAC90KP4C701027",
+                      "imei":  "864414041321223",
+                      "mac_address":  "FC83C6140264",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Toserba Yogya Kuningan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "KR1U",
+                      "serial_number_modem":  "NBCHAC90KP4C700579",
+                      "imei":  "864414041316348",
+                      "mac_address":  "FC83C613FEE4",
+                      "is_new_store":  false,
+                      "name":  "TOYS RETAIL - Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "FQ31",
+                      "serial_number_modem":  "NBCHAC90KP4C700837",
+                      "imei":  "864414041324342",
+                      "mac_address":  "FC83C61400E8",
+                      "is_new_store":  false,
+                      "name":  "FOOTLOCKER - Ayani Mega Mall Pontianak",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CX2C",
+                      "serial_number_modem":  "NBCHAC90KP4C700639",
+                      "imei":  "864414041316322",
+                      "mac_address":  "FC83C613FF5C",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Mall Panakukkang Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSAV",
+                      "serial_number_modem":  "NBCHAC90KP4C700685",
+                      "imei":  "864414041318989",
+                      "mac_address":  "FC83C613FFB8",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Trans Park Bintaro",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "FQ53",
+                      "serial_number_modem":  "NBCHAC90KP4C700241",
+                      "imei":  "864414041321900",
+                      "mac_address":  "FC83C613FC40",
+                      "is_new_store":  false,
+                      "name":  "FOOTLOCKER - 23 Mall Semarang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKT5",
+                      "serial_number_modem":  "NBCHAC90KP4C700908",
+                      "imei":  "864414041329283",
+                      "mac_address":  "FC83C6140176",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - 23 Mall Semarang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSIL",
+                      "serial_number_modem":  "NBCHAC90KP4C700969",
+                      "imei":  "864414041311562",
+                      "mac_address":  "FC83C61401F0",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - 23 Mall Semarang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "H028",
+                      "serial_number_modem":  "NBCHAC90KP4C700723",
+                      "imei":  "864414041309749",
+                      "mac_address":  "FC83C6140004",
+                      "is_new_store":  false,
+                      "name":  "HOKA - 23 Mall Semarang = SPORT STATION - Ruko Yosodipuro Solo",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "KS52",
+                      "serial_number_modem":  "NBCHAC90KP4C700410",
+                      "imei":  "864414041314681",
+                      "mac_address":  "FC83C613FD92",
+                      "is_new_store":  false,
+                      "name":  "KIDS STATION - 23 Mall Semarang = IT Bandung 1",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PYG2",
+                      "serial_number_modem":  "NBCHAC90KP4C701008",
+                      "imei":  "864414041328269",
+                      "mac_address":  "FC83C614023E",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - 23 Mall Semarang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "AX39",
+                      "serial_number_modem":  "NBCHAC90KP4C700073",
+                      "imei":  "864414041327907",
+                      "mac_address":  "FC83C613FAF0",
+                      "is_new_store":  false,
+                      "name":  "ASICS - 23 Mall Semarang = IT Bandung 2",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CVF8",
+                      "serial_number_modem":  "NBCHAC90KP59B00370",
+                      "imei":  "864414041331800",
+                      "mac_address":  "FC83C61545E2",
+                      "is_new_store":  false,
+                      "name":  "CONVERSE - 23 Mall Semarang = BAZAR KIDS - Jogja City Mall",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "GH62",
+                      "serial_number_modem":  "NBCHAC90KP59A00032",
+                      "imei":  "864414041344142",
+                      "mac_address":  "FC83C61548EE",
+                      "is_new_store":  false,
+                      "name":  "GOLF HOUSE  - 23 Mall Semarang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "ED67",
+                      "serial_number_modem":  "NBCHAC90KP59B00133",
+                      "imei":  "864414041341544",
+                      "mac_address":  "FC83C6154408",
+                      "is_new_store":  false,
+                      "name":  "STEVE MAIDEN - 23 Mall Semarang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PS34",
+                      "serial_number_modem":  "NBCHAC90KP4C700051",
+                      "imei":  "864414041317247",
+                      "mac_address":  "FC83C613FAC4",
+                      "is_new_store":  false,
+                      "name":  "PLANET SPORT - Pasific Place Jakarta",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "BZ7M",
+                      "serial_number_modem":  "NBCHAC90KP59B00177",
+                      "imei":  "864414041339829",
+                      "mac_address":  "FC83C6154460",
+                      "is_new_store":  false,
+                      "name":  "BAZAAR WORLD CUP -  PRJ Kemayoran",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "A709",
+                      "serial_number_modem":  "NBCHAC90KP4C700575",
+                      "imei":  "864414041315522",
+                      "mac_address":  "FC83C613FEDC",
+                      "is_new_store":  false,
+                      "name":  "ANTA - TSM Cibubur",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKS9",
+                      "serial_number_modem":  "NBCHAC90KP4C700991",
+                      "imei":  "864414041320589",
+                      "mac_address":  "FC83C614021C",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Grand Mall Maros",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CVG1",
+                      "serial_number_modem":  "NBCHAC90KP4C700830",
+                      "imei":  "864414041318427",
+                      "mac_address":  "FC83C61400DA",
+                      "is_new_store":  false,
+                      "name":  "CONVERSE - Panakukkang Mall Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "NI04",
+                      "serial_number_modem":  "NBCHAC90KP4C700034",
+                      "imei":  "864414041328962",
+                      "mac_address":  "FC83C613FAA2",
+                      "is_new_store":  false,
+                      "name":  "NIKE - TSM Cibubur",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "DA03",
+                      "serial_number_modem":  "NBCHAC90KP4C700314",
+                      "imei":  "864414041320928",
+                      "mac_address":  "FC83C613FCD2",
+                      "is_new_store":  false,
+                      "name":  "DIADORA - Ciputra Tangerang",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKT8",
+                      "serial_number_modem":  "NBCHAC90KP4C700834",
+                      "imei":  "864414041321686",
+                      "mac_address":  "FC83C61400E2",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - The King Bandung",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "FQ55",
+                      "serial_number_modem":  "NBCHAC90KP4C700622",
+                      "imei":  "864414041315241",
+                      "mac_address":  "FC83C613FF3A",
+                      "is_new_store":  false,
+                      "name":  "FOOTLOCKER - Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "AF78",
+                      "serial_number_modem":  "NBCHAC90KP59B00521",
+                      "imei":  "864414041292929",
+                      "mac_address":  "FC83C6154710",
+                      "is_new_store":  false,
+                      "name":  "THE ATHLETE FOOT - Duta Mall Palangkaraya",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "AD62",
+                      "serial_number_modem":  "NBCHAC90KP4C700104",
+                      "imei":  "864414041325281",
+                      "mac_address":  "FC83C613FB2E",
+                      "is_new_store":  false,
+                      "name":  "ADIDAS - TSM Bandung",
+                      "monthly_quota":  "50 Gb"
+                  },
+                  {
+                      "store_code":  "FQ52",
+                      "serial_number_modem":  "NBCHAC90KP59B00051",
+                      "imei":  "864414041298884",
+                      "mac_address":  "FC83C6154364",
+                      "is_new_store":  false,
+                      "name":  "FOOTLOCKER - Manado Town Square",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSM1",
+                      "serial_number_modem":  "NBCHAC90KP59A00222",
+                      "imei":  "864414041347004",
+                      "mac_address":  "FC83C6154A6A",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Toserba Yogya Tasikmalaya",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RSA9",
+                      "serial_number_modem":  "NBCHAC90KP59B00208",
+                      "imei":  "864414041333640",
+                      "mac_address":  "FC83C615449E",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORT HOUSE - Big Mall Samarinda",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SS4I",
+                      "serial_number_modem":  "NBCHAC90KP59B00161",
+                      "imei":  "864414041342062",
+                      "mac_address":  "FC83C6154440",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Ramayan Rampak Balikpapan",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RSC2",
+                      "serial_number_modem":  "NBCHAC90KP59B00280",
+                      "imei":  "864414041332386",
+                      "mac_address":  "FC83C615452E",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORT HOUSE - Duta Mall Banjarmasin",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SSL7",
+                      "serial_number_modem":  "NBCHAC90KP59B00145",
+                      "imei":  "864414041340702",
+                      "mac_address":  "FC83C6154420",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Ramayana Samarinda Baru",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SSGB",
+                      "serial_number_modem":  "NBCHAC90KP4C700615",
+                      "imei":  "864414041316009",
+                      "mac_address":  "FC83C613FF2C",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - The Kings Bandung",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RSD5",
+                      "serial_number_modem":  "NBCHAC90KP4C700160",
+                      "imei":  "864414041315704",
+                      "mac_address":  "FC83C613FB9E",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORT HOUSE - Mall Panakukkang Makasar",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "NE71",
+                      "serial_number_modem":  "NBCHAC90KP59A00194",
+                      "imei":  "864414041338904",
+                      "mac_address":  "FC83C6154A32",
+                      "is_new_store":  false,
+                      "name":  "NEW BALANCE - TSM Cibubur",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "ITHO1",
+                      "serial_number_modem":  "NBCHAC90KP59B00429",
+                      "imei":  "864414041337286",
+                      "mac_address":  "FC83C6154658",
+                      "is_new_store":  false,
+                      "name":  "IT HO 1 - Sudirman Center Lt 19",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "ITHO2",
+                      "serial_number_modem":  "NBCHAC90KP59A00015",
+                      "imei":  "864414041335025",
+                      "mac_address":  "FC83C61548CC",
+                      "is_new_store":  false,
+                      "name":  "IT HO 2 - Sudirman Center Lt 19",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SS4P",
+                      "serial_number_modem":  "NBCHAC90KP59B00098",
+                      "imei":  "864414041336809",
+                      "mac_address":  "FC83C61543C2",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Ramayana Central Plaza Mall Samarinda",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SSBV",
+                      "serial_number_modem":  "NBCHAC90KP59B00150",
+                      "imei":  "864414041340561",
+                      "mac_address":  "FC83C615442A",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Ramayana Pontianak",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "BZ6U",
+                      "serial_number_modem":  "NBCHAC90KP59A00200",
+                      "imei":  "864414041337708",
+                      "mac_address":  "FC83C6154A3E",
+                      "is_new_store":  false,
+                      "name":  "BAZAR SPORT - Grand Mall Singkawang",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "UT04",
+                      "serial_number_modem":  "NBCHAC90KP59B00156",
+                      "imei":  "864414041340223",
+                      "mac_address":  "FC83C6154436",
+                      "is_new_store":  false,
+                      "name":  "FLIF AND SLIDE - Discovery Mall Bali",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CXE5",
+                      "serial_number_modem":  "NBCHAC90KP59B00101",
+                      "imei":  "864414041336502",
+                      "mac_address":  "FC83C61543C8",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Discovery Mall Bali",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "ED71",
+                      "serial_number_modem":  "NBCHAC90KP4C700825",
+                      "imei":  "864414041312560",
+                      "mac_address":  "FC83C61400D0",
+                      "is_new_store":  false,
+                      "name":  "STEVE MADDEN - Bandara Kualanamu Medan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "DO60",
+                      "serial_number_modem":  "NBCHAC90KP4C700690",
+                      "imei":  "864414041324243",
+                      "mac_address":  "FC83C613FFC2",
+                      "is_new_store":  false,
+                      "name":  "ALDO - Bandara Kualanamu Medan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "NI11",
+                      "serial_number_modem":  "NBCHAC90KP59A00037",
+                      "imei":  "864414041331388",
+                      "mac_address":  "FC83C61548F8",
+                      "is_new_store":  false,
+                      "name":  "NIKE - Aeon Delta Mas Bekasi",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CVH3",
+                      "serial_number_modem":  "NBCHAC90KP59B00438",
+                      "imei":  "864414041336262",
+                      "mac_address":  "FC83C615466A",
+                      "is_new_store":  false,
+                      "name":  "CONVERSE - Bandara Sultan Hasanuddin Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKW4",
+                      "serial_number_modem":  "NBCHAC90KP59A00199",
+                      "imei":  "864414041338821",
+                      "mac_address":  "FC83C6154A3C",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Bandara Sultan Hasanuddin Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SSKA",
+                      "serial_number_modem":  "NBCHAC90KP59A00070",
+                      "imei":  "864414041341981",
+                      "mac_address":  "FC83C615493A",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Bandara Sultan Hasanuddin Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "NR81",
+                      "serial_number_modem":  "NBCHAC90KP59B00237",
+                      "imei":  "864414041330844",
+                      "mac_address":  "FC83C61544D8",
+                      "is_new_store":  false,
+                      "name":  "NEW ERA - Bandara Sultan Hasanuddin Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CXF7",
+                      "serial_number_modem":  "NBCHAC90KP4C700326",
+                      "imei":  "864414041317569",
+                      "mac_address":  "FC83C613FCEA",
+                      "is_new_store":  false,
+                      "name":  "CROCS - Bandara Sultan Hasanuddin Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "KST3",
+                      "serial_number_modem":  "NBCHAC90KP59B00387",
+                      "imei":  "864414041331560",
+                      "mac_address":  "FC83C6154604",
+                      "is_new_store":  false,
+                      "name":  "KIDZ STATION - Bandara Sultan Hasanuddin Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "SKF7",
+                      "serial_number_modem":  "NBCHAC90KP59A00123",
+                      "imei":  "864414041345008",
+                      "mac_address":  "FC83C61549A4",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - LIVING WORLD PEKANBARU",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SK70",
+                      "serial_number_modem":  "NBCHAC90KP59B00109",
+                      "imei":  "864414041341643",
+                      "mac_address":  "FC83C61543D8",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - SOLO PARAGON",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "IK05",
+                      "serial_number_modem":  "NBCHAC90KP59B00466",
+                      "imei":  "864414041333202",
+                      "mac_address":  "FC83C61546A2",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS KIDS - Q MALL BANJARBARU",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RSC4",
+                      "serial_number_modem":  "NBCHAC90KP59B00157",
+                      "imei":  "864414041341320",
+                      "mac_address":  "FC83C6154438",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE - MDS GRAGE MALL CIREBON",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "IK03",
+                      "serial_number_modem":  "NBCHAC90KP59B00137",
+                      "imei":  "864414041341122",
+                      "mac_address":  "FC83C6154410",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS KIDS - DUTA MALL BANJARMASIN",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SKJ9",
+                      "serial_number_modem":  "NBCHAC90KP59A00212",
+                      "imei":  "864414041337229",
+                      "mac_address":  "FC83C6154A56",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - BATU TOWN SQUARE",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "IK02",
+                      "serial_number_modem":  "NBCHAC90KP59A00106",
+                      "imei":  "864414041345289",
+                      "mac_address":  "FC83C6154982",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS KIDS - MANADO TOWN SQUARE",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SKM7",
+                      "serial_number_modem":  "NBCHAC90KP59A00049",
+                      "imei":  "864414041343466",
+                      "mac_address":  "FC83C6154910",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - BUMI RAYA PONTIANAK",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SKN3",
+                      "serial_number_modem":  "NBCHAC90KP59B00442",
+                      "imei":  "864414041333186",
+                      "mac_address":  "FC83C6154672",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - SUZUYA ACEH",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SKK8",
+                      "serial_number_modem":  "NBCHAC90KP59A00265",
+                      "imei":  "864414041346402",
+                      "mac_address":  "FC83C6154AC0",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - Q MALL BANJARBARU",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SS0C",
+                      "serial_number_modem":  "NBCHAC90KP59A00027",
+                      "imei":  "864414041342500",
+                      "mac_address":  "FC83C61548E4",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - RAMAYANA PEKALONGAN",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SKN7",
+                      "serial_number_modem":  "NBCHAC90KP59B00170",
+                      "imei":  "864414041340462",
+                      "mac_address":  "FC83C6154452",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - PLAZA AMBARRUKMO",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RSA3",
+                      "serial_number_modem":  "NBCHAC90KP59B00221",
+                      "imei":  "864414041334283",
+                      "mac_address":  "FC83C61544B8",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE - MDS KEDIRI LAND",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SKM3",
+                      "serial_number_modem":  "NBCHAC90KP59A00060",
+                      "imei":  "864414041338961",
+                      "mac_address":  "FC83C6154926",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - MALL JATILAND TERNATE",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SS3C",
+                      "serial_number_modem":  "NBCHAC90KP59B00340",
+                      "imei":  "864414041332220",
+                      "mac_address":  "FC83C61545A6",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - TOSERBA YOGYA CIREBON JUNCTION",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SS3P",
+                      "serial_number_modem":  "NBCHAC90KP59B00259",
+                      "imei":  "864414041334705",
+                      "mac_address":  "FC83C6154504",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - PASAR ATOM MALL SURABAYA",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RSC7",
+                      "serial_number_modem":  "NBCHAC90KP59A00202",
+                      "imei":  "864414041337567",
+                      "mac_address":  "FC83C6154A42",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE - MDS AMBON PLAZA",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SKN1",
+                      "serial_number_modem":  "NBCHAC90KP59B00367",
+                      "imei":  "864414041334721",
+                      "mac_address":  "FC83C61545DC",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS - GORONTALO MALL",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "IK01",
+                      "serial_number_modem":  "NBCHAC90KP59A00001",
+                      "imei":  "864414041347202",
+                      "mac_address":  "FC83C61548B0",
+                      "is_new_store":  false,
+                      "name":  "SKECHERS KIDS - TRANS STUDIO MAKASSAR",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RSC8",
+                      "serial_number_modem":  "NBCHAC90KP4C700416",
+                      "imei":  "864414041328921",
+                      "mac_address":  "FC83C613FD9E",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE - (SIS) ROYAL PLAZA SURABAYA",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "PY14",
+                      "serial_number_modem":  "NBCHAC90KP59B00379",
+                      "imei":  "864414041334945",
+                      "mac_address":  "FC83C61545F4",
+                      "is_new_store":  false,
+                      "name":  "PAYLESS - MDS DUTA MALL BANJARMASIN",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RSD6",
+                      "serial_number_modem":  "NBCHAC90KP59A00007",
+                      "imei":  "864414041342187",
+                      "mac_address":  "FC83C61548BC",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE - MDS MEGAMALL A YANI PONTIANAK",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RSD8",
+                      "serial_number_modem":  "NBCHAC90KP59A00169",
+                      "imei":  "864414041333061",
+                      "mac_address":  "FC83C6154A00",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE - MDS SIDOARJO TOWN SQUARE",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SSGT",
+                      "serial_number_modem":  "NBCHAC90KP59B00271",
+                      "imei":  "864414041333582",
+                      "mac_address":  "FC83C615451C",
+                      "is_new_store":  false,
+                      "name":  "SPORTS STATION - MANOKWARI CITY MALL",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SSCB",
+                      "serial_number_modem":  "NBCHAC90KP59A00311",
+                      "imei":  "864414041346626",
+                      "mac_address":  "FC83C6154B1C",
+                      "is_new_store":  false,
+                      "name":  "SPORTS STATION - TOSERBA YOGYA TEGAL",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SS9I",
+                      "serial_number_modem":  "NBCHAC90KP59B00301",
+                      "imei":  "864414041331883",
+                      "mac_address":  "FC83C6154558",
+                      "is_new_store":  false,
+                      "name":  "SPORTS STATION - TOSERBA YOGYA MAJALENGKA",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RS85",
+                      "serial_number_modem":  "NBCHAC90KP59B00396",
+                      "imei":  "864414041332840",
+                      "mac_address":  "FC83C6154616",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE - MDS CIREBON SUPERBLOCK",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "RSA1",
+                      "serial_number_modem":  "NBCHAC90KP59B00391",
+                      "imei":  "864414041335769",
+                      "mac_address":  "FC83C615460C",
+                      "is_new_store":  false,
+                      "name":  "ROYAL SPORTING HOUSE -  MDS EPICENTRUM MALL LOMBOK",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SSBT",
+                      "serial_number_modem":  "NBCHAC90KP59B00194",
+                      "imei":  "864414041340306",
+                      "mac_address":  "FC83C6154482",
+                      "is_new_store":  false,
+                      "name":  "SPORTS STATION - RAMAYANA KUPANG",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "AD82",
+                      "serial_number_modem":  "NBCHAC90KP59B00410",
+                      "imei":  "864414041331024",
+                      "mac_address":  "FC83C6154632",
+                      "is_new_store":  false,
+                      "name":  "ADIDAS - Bandara Sultan Hasanuddin Makasar",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PY16",
+                      "serial_number_modem":  "NBCHAC90KP59B00389",
+                      "imei":  "864414041335082",
+                      "mac_address":  "FC83C6154608",
+                      "is_new_store":  true,
+                      "name":  "PAYLESS - SUN CITY MADIUN",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SSJJ",
+                      "serial_number_modem":  "NBCHAC90KP59B00303",
+                      "imei":  "864414041332741",
+                      "mac_address":  "FC83C615455C",
+                      "is_new_store":  false,
+                      "name":  "SPORTS STATION - SUN CITY MADIUN",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "SSID",
+                      "serial_number_modem":  "NBCHAC90KP59B00420",
+                      "imei":  "864414041337344",
+                      "mac_address":  "FC83C6154646",
+                      "is_new_store":  false,
+                      "name":  "SPORT STATION - Bandara kualanamu Medan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "PU34",
+                      "serial_number_modem":  "NBCHAC90KP59B00385",
+                      "imei":  "864414041331289",
+                      "mac_address":  "FC83C6154600",
+                      "is_new_store":  false,
+                      "name":  "PUMA - Bandara kualanamu Medan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "CV64",
+                      "serial_number_modem":  "NBCHAC90KP59B00283",
+                      "imei":  "864414041332543",
+                      "mac_address":  "FC83C6154534",
+                      "is_new_store":  false,
+                      "name":  "CONVERSE - Bandara kualanamu Medan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "KSB0",
+                      "serial_number_modem":  "NBCHAC90KP59B00459",
+                      "imei":  "864414041333160",
+                      "mac_address":  "FC83C6154694",
+                      "is_new_store":  false,
+                      "name":  "KIDZ STATION - Bandara kualanamu Medan",
+                      "monthly_quota":  "100 Gb"
+                  },
+                  {
+                      "store_code":  "WHCL",
+                      "serial_number_modem":  "NBCHAC90KP59B00398",
+                      "imei":  "864414041332709",
+                      "mac_address":  "FC83C615461A",
+                      "is_new_store":  false,
+                      "name":  "Warehouse Cella Bogor",
+                      "monthly_quota":  "30 Gb"
+                  },
+                  {
+                      "store_code":  "AD86",
+                      "serial_number_modem":  "NBCHAC90KP59B00456",
+                      "imei":  "864414041335421",
+                      "mac_address":  "FC83C615468E",
+                      "is_new_store":  false,
+                      "name":  "ADIDAS - Citylink Bandung",
+                      "monthly_quota":  "100 Gb"
+                  }
+              ]
+}

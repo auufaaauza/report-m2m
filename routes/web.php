@@ -6,6 +6,7 @@ use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\CustomerController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\ImportController;
+use App\Http\Controllers\MasterDataImportController;
 use App\Http\Controllers\ReportController;
 use App\Http\Controllers\TicketController;
 use Illuminate\Support\Facades\Route;
@@ -50,6 +51,8 @@ Route::middleware(['auth', 'active.admin'])->group(function (): void {
     Route::get('/customers', [CustomerController::class, 'index'])->name('customers.index');
     Route::post('/customers', [CustomerController::class, 'storeCustomer'])->name('customers.store');
     Route::post('/stores', [CustomerController::class, 'storeStore'])->name('stores.store');
+    Route::get('/stores/import-template', [MasterDataImportController::class, 'downloadTemplate'])->name('stores.import-template');
+    Route::post('/stores/import', [MasterDataImportController::class, 'import'])->name('stores.import');
     Route::put('/stores/{store}', [CustomerController::class, 'updateStore'])->name('stores.update');
     Route::delete('/stores/{store}', [CustomerController::class, 'destroyStore'])->name('stores.destroy');
 

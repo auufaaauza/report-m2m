@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
-#[Fillable(['customer_id', 'store_code', 'alias_codes', 'name', 'monthly_quota', 'notes', 'is_active'])]
+#[Fillable(['customer_id', 'store_code', 'alias_codes', 'name', 'monthly_quota', 'notes', 'serial_number_modem', 'imei', 'mac_address', 'is_active'])]
 class Store extends Model
 {
     use HasFactory;

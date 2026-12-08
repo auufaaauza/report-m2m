@@ -126,9 +126,9 @@ class PdfImportAndParsingTest extends TestCase
 
         $this->assertSame(174, Ticket::query()->where('customer_id', $map->id)->count());
 
-        // Ticket #1 (262300072): "storeCX2I" + "bad signal" + "perpanjang masa kuota" -> CX2I & Kuota
+        // Ticket #1 (262300072): "storeCX2I" is an OCR variant of CX2L; quota issue is classified as Kuota.
         $t1 = Ticket::query()->where('ticket_number', '262300072')->firstOrFail();
-        $this->assertSame('CX2I', $t1->detected_store_code);
+        $this->assertSame('CX2L', $t1->detected_store_code);
         $this->assertSame('Kuota', $t1->category?->name);
         $this->assertFalse($t1->has_no_store);
         $this->assertNotEmpty($t1->raw_text);

@@ -7,6 +7,7 @@ use App\Models\Store;
 use App\Models\Ticket;
 use Carbon\Carbon;
 use PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use PhpOffice\PhpSpreadsheet\Cell\DataType;
 use PhpOffice\PhpSpreadsheet\Chart\DataSeriesValues;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Shared\Date as ExcelDate;
@@ -99,20 +100,28 @@ class ExcelExportService
 
         $sheet->setCellValue('B2', "Detail Tiket - Monthly Report, 1-{$daysInMonth} {$monthNameId} {$year}");
         $sheet->setCellValue('B3', "CID {$customer->customer_code} {$customer->name}");
+        $sheet->setCellValue('K5', 'Serial Number Modem');
+        $sheet->setCellValue('L5', 'IMEI');
+        $sheet->setCellValue('M5', 'MAC Address');
+        $sheet->duplicateStyle($sheet->getStyle('J5'), 'K5:M5');
 
         $existingMax = max(250, $sheet->getHighestDataRow());
         for ($r = 6; $r <= $existingMax; $r++) {
-            foreach (range('B', 'J') as $col) {
+            foreach (range('B', 'M') as $col) {
                 $sheet->setCellValue("{$col}{$r}", null);
             }
         }
 
         $styleTemplateRange = 'B6:J6';
+        $sheet->getColumnDimension('K')->setWidth(25);
+        $sheet->getColumnDimension('L')->setWidth(18);
+        $sheet->getColumnDimension('M')->setWidth(18);
         $row = 6;
         foreach ($tickets as $idx => $ticket) {
             if ($row > 6) {
                 $sheet->duplicateStyle($sheet->getStyle($styleTemplateRange), "B{$row}:J{$row}");
             }
+            $sheet->duplicateStyle($sheet->getStyle('J6'), "K{$row}:M{$row}");
 
             $storeLabel = $ticket->has_no_store ? '-' : ($ticket->store_display_name ?: '-');
             $categoryLabel = $ticket->category?->name ?? 'Belum Dikategorikan';
@@ -128,9 +137,16 @@ class ExcelExportService
             $sheet->setCellValue("H{$row}", $ticket->solution_summary ?: '-');
             $sheet->setCellValue("I{$row}", $categoryLabel);
             $sheet->setCellValue("J{$row}", $this->buildWeekIfFormula($row, $year, $month, $weeks));
+            $sheet->setCellValueExplicit("K{$row}", $ticket->primaryStore?->serial_number_modem ?? '-', DataType::TYPE_STRING);
+            $sheet->setCellValueExplicit("L{$row}", $ticket->primaryStore?->imei ?? '-', DataType::TYPE_STRING);
+            $sheet->setCellValueExplicit("M{$row}", $ticket->primaryStore?->mac_address ?? '-', DataType::TYPE_STRING);
 
             $row++;
         }
+
+        $lastTicketRow = max(6, $row - 1);
+        $sheet->setAutoFilter("B5:M{$lastTicketRow}");
+        $sheet->getPageSetup()->setPrintArea("B2:M{$lastTicketRow}");
     }
 
     /**
@@ -408,11 +424,28 @@ class ExcelExportService
         $sheet->setCellValue('B2', "{$customer->customer_code}_{$customer->name}");
 
         $maxClear = max(300, $sheet->getHighestDataRow() + 5);
+        $sheet->setCellValue('B5', 'NO');
+        $sheet->setCellValue('C5', 'CUSTOMER');
+        $sheet->setCellValue('D5', 'KODE');
+        $sheet->setCellValue('E5', 'LOKASI SITE');
+        $sheet->setCellValue('F5', 'SERIAL NUMBER MODEM');
+        $sheet->setCellValue('G5', 'IMEI');
+        $sheet->setCellValue('H5', 'MAC ADDRESS');
+        $sheet->setCellValue('I5', 'KUOTA/BULAN');
+        $sheet->setCellValue('J5', 'KETERANGAN');
+        $sheet->duplicateStyle($sheet->getStyle('G5'), 'H5:J5');
+
         for ($r = 6; $r <= $maxClear; $r++) {
-            foreach (['B', 'C', 'D', 'E', 'F', 'G'] as $col) {
+            foreach (range('B', 'J') as $col) {
                 $sheet->setCellValue("{$col}{$r}", null);
             }
         }
+
+        $sheet->getColumnDimension('F')->setWidth(25);
+        $sheet->getColumnDimension('G')->setWidth(18);
+        $sheet->getColumnDimension('H')->setWidth(18);
+        $sheet->getColumnDimension('I')->setWidth(15);
+        $sheet->getColumnDimension('J')->setWidth(32);
 
         $stores = Store::query()
             ->where('customer_id', $customer->id)
@@ -429,10 +462,18 @@ class ExcelExportService
             $sheet->setCellValue("C{$row}", $customer->short_name);
             $sheet->setCellValue("D{$row}", $codeLabel);
             $sheet->setCellValue("E{$row}", $store->name);
-            $sheet->setCellValue("F{$row}", $store->monthly_quota ?? '');
-            $sheet->setCellValue("G{$row}", $store->notes ?? '');
+            $sheet->setCellValueExplicit("F{$row}", $store->serial_number_modem ?? '', DataType::TYPE_STRING);
+            $sheet->setCellValueExplicit("G{$row}", $store->imei ?? '', DataType::TYPE_STRING);
+            $sheet->setCellValueExplicit("H{$row}", $store->mac_address ?? '', DataType::TYPE_STRING);
+            $sheet->setCellValue("I{$row}", $store->monthly_quota ?? '');
+            $sheet->setCellValue("J{$row}", $store->notes ?? '');
+            $sheet->duplicateStyle($sheet->getStyle("G{$row}"), "H{$row}:J{$row}");
             $row++;
         }
+
+        $lastStoreRow = max(6, $row - 1);
+        $sheet->setAutoFilter("B5:J{$lastStoreRow}");
+        $sheet->getPageSetup()->setPrintArea("A1:J{$lastStoreRow}");
     }
 
     /**

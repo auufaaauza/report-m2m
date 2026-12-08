@@ -306,6 +306,9 @@
                     <th class="px-3 py-3 text-left">Tanggal Mulai</th>
                     <th class="px-3 py-3 text-left">Kode Store</th>
                     <th class="px-3 py-3 text-left">Store</th>
+                    <th class="px-3 py-3 text-left">Serial Number Modem</th>
+                    <th class="px-3 py-3 text-left">IMEI</th>
+                    <th class="px-3 py-3 text-left">MAC Address</th>
                     <th class="px-3 py-3 text-left">Masalah</th>
                     <th class="px-3 py-3 text-left">Penyelesaian</th>
                     <th class="px-3 py-3 text-left">Kategori</th>
@@ -332,6 +335,9 @@
                         <td class="px-3 py-2.5 whitespace-nowrap">{{ $t->started_at->format('d-M-Y') }}</td>
                         <td class="px-3 py-2.5 font-mono">{{ $t->has_no_store ? '-' : ($t->detected_store_code ?: '-') }}</td>
                         <td class="px-3 py-2.5">{{ $t->has_no_store ? '-' : ($t->store_display_name ?: '-') }}</td>
+                        <td class="px-3 py-2.5 font-mono">{{ $t->primaryStore?->serial_number_modem ?? '-' }}</td>
+                        <td class="px-3 py-2.5 font-mono">{{ $t->primaryStore?->imei ?? '-' }}</td>
+                        <td class="px-3 py-2.5 font-mono">{{ $t->primaryStore?->mac_address ?? '-' }}</td>
                         <td class="px-3 py-2.5 max-w-[240px]">{{ $t->problem_summary }}</td>
                         <td class="px-3 py-2.5 max-w-[240px]">{{ $t->solution_summary }}</td>
                         <td class="px-3 py-2.5 whitespace-nowrap">{{ $t->category?->name ?? 'Belum Dikategorikan' }}</td>
@@ -339,7 +345,7 @@
                     </tr>
                 @empty
                     <tr>
-                        <td colspan="9" class="px-4 py-8 text-center text-slate-500">Belum ada tiket pada periode ini.</td>
+                        <td colspan="12" class="px-4 py-8 text-center text-slate-500">Belum ada tiket pada periode ini.</td>
                     </tr>
                 @endforelse
             </tbody>
@@ -355,6 +361,9 @@
                     <th class="px-4 py-3 text-left">CUSTOMER</th>
                     <th class="px-4 py-3 text-left">KODE</th>
                     <th class="px-4 py-3 text-left">LOKASI SITE</th>
+                    <th class="px-4 py-3 text-left">SERIAL NUMBER MODEM</th>
+                    <th class="px-4 py-3 text-left">IMEI</th>
+                    <th class="px-4 py-3 text-left">MAC ADDRESS</th>
                     <th class="px-4 py-3 text-left">KUOTA/BULAN</th>
                     <th class="px-4 py-3 text-left">KETERANGAN</th>
                 </tr>
@@ -366,12 +375,15 @@
                         <td class="px-4 py-2.5 font-semibold">{{ $customer?->short_name }}</td>
                         <td class="px-4 py-2.5 font-mono font-semibold">{{ $st->store_code }}{{ $st->alias_codes ? ' = ' . $st->alias_codes : '' }}</td>
                         <td class="px-4 py-2.5">{{ $st->name }}</td>
+                        <td class="px-4 py-2.5 font-mono">{{ $st->serial_number_modem ?? '-' }}</td>
+                        <td class="px-4 py-2.5 font-mono">{{ $st->imei ?? '-' }}</td>
+                        <td class="px-4 py-2.5 font-mono">{{ $st->mac_address ?? '-' }}</td>
                         <td class="px-4 py-2.5">{{ $st->monthly_quota ?? '-' }}</td>
                         <td class="px-4 py-2.5">{{ $st->notes ?? '-' }}</td>
                     </tr>
                 @empty
                     <tr>
-                        <td colspan="6" class="px-4 py-8 text-center text-slate-500">Belum ada data master store.</td>
+                        <td colspan="9" class="px-4 py-8 text-center text-slate-500">Belum ada data master store.</td>
                     </tr>
                 @endforelse
             </tbody>

@@ -28,7 +28,10 @@ class CustomerController extends Controller
                 $q->where(function ($sub) use ($search): void {
                     $sub->where('store_code', 'like', "%{$search}%")
                         ->orWhere('alias_codes', 'like', "%{$search}%")
-                        ->orWhere('name', 'like', "%{$search}%");
+                        ->orWhere('name', 'like', "%{$search}%")
+                        ->orWhere('serial_number_modem', 'like', "%{$search}%")
+                        ->orWhere('imei', 'like', "%{$search}%")
+                        ->orWhere('mac_address', 'like', "%{$search}%");
                 });
             })
             ->orderBy('customer_id')
@@ -75,10 +78,16 @@ class CustomerController extends Controller
             'name' => ['required', 'string', 'max:255'],
             'monthly_quota' => ['nullable', 'string', 'max:40'],
             'notes' => ['nullable', 'string', 'max:255'],
+            'serial_number_modem' => ['nullable', 'string', 'max:50', 'unique:stores,serial_number_modem'],
+            'imei' => ['nullable', 'digits:15', 'unique:stores,imei'],
+            'mac_address' => ['nullable', 'string', 'max:17'],
         ]);
 
         $validated['store_code'] = strtoupper(trim($validated['store_code']));
         $validated['alias_codes'] = $validated['alias_codes'] ? strtoupper(trim($validated['alias_codes'])) : null;
+        $validated['imei'] = $validated['imei'] ?: null;
+        $validated['serial_number_modem'] = $validated['serial_number_modem'] ? strtoupper(trim($validated['serial_number_modem'])) : null;
+        $validated['mac_address'] = $validated['mac_address'] ? strtoupper(trim($validated['mac_address'])) : null;
         $validated['is_active'] = true;
 
         Store::query()->create($validated);
@@ -103,6 +112,9 @@ class CustomerController extends Controller
             'name' => ['required', 'string', 'max:255'],
             'monthly_quota' => ['nullable', 'string', 'max:40'],
             'notes' => ['nullable', 'string', 'max:255'],
+            'serial_number_modem' => ['nullable', 'string', 'max:50', Rule::unique('stores', 'serial_number_modem')->ignore($store->id)],
+            'imei' => ['nullable', 'digits:15', Rule::unique('stores', 'imei')->ignore($store->id)],
+            'mac_address' => ['nullable', 'string', 'max:17'],
             'is_active' => ['sometimes', 'boolean'],
         ]);
 
@@ -112,6 +124,9 @@ class CustomerController extends Controller
             'name' => $validated['name'],
             'monthly_quota' => $validated['monthly_quota'] ?? null,
             'notes' => $validated['notes'] ?? null,
+            'imei' => $validated['imei'] ?: null,
+            'serial_number_modem' => $validated['serial_number_modem'] ? strtoupper(trim($validated['serial_number_modem'])) : null,
+            'mac_address' => $validated['mac_address'] ? strtoupper(trim($validated['mac_address'])) : null,
             'is_active' => $request->boolean('is_active', true),
         ]);
 
