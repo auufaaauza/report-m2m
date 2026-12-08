@@ -71,6 +71,8 @@ class ExcelExportService
 
         $writer = IOFactory::createWriter($spreadsheet, 'Xlsx');
         $writer->setIncludeCharts(true);
+        $writer->setPreCalculateFormulas(false);
+        $writer->setForceFullCalc(true);
         $writer->save($outputPath);
 
         return $outputPath;
@@ -203,7 +205,12 @@ class ExcelExportService
         foreach ($weeks as $i => $week) {
             $r = $wStart + $i;
             $sheet->setCellValue("B{$r}", $week['label']);
-            $sheet->setCellValue("C{$r}", "=COUNTIF('Detail Tiket'!\$J\$6:\$J\${$ticketEndRow},B{$r})");
+            $startDate = sprintf('DATE(%d,%d,%d)', $year, $month, $week['start_day']);
+            $endDateExclusive = sprintf('DATE(%d,%d,%d)', $year, $month, $week['end_day'] + 1);
+            $sheet->setCellValue(
+                "C{$r}",
+                "=COUNTIFS('Detail Tiket'!\$D\$6:\$D\${$ticketEndRow},\">=\"&{$startDate},'Detail Tiket'!\$D\$6:\$D\${$ticketEndRow},\"<\"&{$endDateExclusive})",
+            );
             $sheet->setCellValue("D{$r}", "=IF(\$C\${$wTotalRow}=0,0,C{$r}/\$C\${$wTotalRow})");
             $sheet->setCellValue("E{$r}", $week['days']);
             $sheet->setCellValue("F{$r}", "=IF(E{$r}=0,0,C{$r}/E{$r})");
@@ -246,11 +253,13 @@ class ExcelExportService
             $r = $wkStart + $i;
             $wRefRow = $wStart + $i;
             $sheet->setCellValue("B{$r}", "=B{$wRefRow}");
+            $startDate = sprintf('DATE(%d,%d,%d)', $year, $month, $week['start_day']);
+            $endDateExclusive = sprintf('DATE(%d,%d,%d)', $year, $month, $week['end_day'] + 1);
             for ($c = 0; $c < $catCount; $c++) {
                 $colLetter = Coordinate::stringFromColumnIndex(3 + $c);
                 $sheet->setCellValue(
                     "{$colLetter}{$r}",
-                    "=COUNTIFS('Detail Tiket'!\$J\$6:\$J\${$ticketEndRow},\$B{$r},'Detail Tiket'!\$I\$6:\$I\${$ticketEndRow},{$colLetter}\${$wkHeaderRow})",
+                    "=COUNTIFS('Detail Tiket'!\$D\$6:\$D\${$ticketEndRow},\">=\"&{$startDate},'Detail Tiket'!\$D\$6:\$D\${$ticketEndRow},\"<\"&{$endDateExclusive},'Detail Tiket'!\$I\$6:\$I\${$ticketEndRow},{$colLetter}\${$wkHeaderRow})",
                 );
                 $sheet->getStyle("{$colLetter}{$r}")->getNumberFormat()->setFormatCode('#,##0');
             }
