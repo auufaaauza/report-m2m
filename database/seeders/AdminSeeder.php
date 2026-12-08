@@ -10,23 +10,35 @@ class AdminSeeder extends Seeder
 {
     public function run(): void
     {
-        $name = (string) config('ticket_analytics.default_admin.name', 'Administrator');
-        $email = (string) config('ticket_analytics.default_admin.email');
-        $password = config('ticket_analytics.default_admin.password');
+        $admins = [
+            'default_admin' => config('ticket_analytics.default_admin'),
+            'additional_admin' => config('ticket_analytics.additional_admin'),
+        ];
 
-        if ($email === '' || empty($password)) {
-            throw new RuntimeException('ADMIN_SEED_EMAIL and ADMIN_SEED_PASSWORD must be configured in environment before running AdminSeeder.');
+        foreach ($admins as $adminKey => $admin) {
+            $name = (string) ($admin['name'] ?? '');
+            $email = (string) ($admin['email'] ?? '');
+            $password = $admin['password'] ?? null;
+
+            if ($adminKey === 'additional_admin' && $email === '' && empty($password)) {
+                continue;
+            }
+
+            if ($email === '' || empty($password)) {
+                $prefix = $adminKey === 'additional_admin' ? 'ADMIN_SEED_SECOND' : 'ADMIN_SEED';
+                throw new RuntimeException("{$prefix}_EMAIL and {$prefix}_PASSWORD must both be configured before running AdminSeeder.");
+            }
+
+            User::query()->updateOrCreate(
+                ['email' => $email],
+                [
+                    'name' => $name,
+                    'password' => $password,
+                    'is_active' => true,
+                    'email_verified_at' => now(),
+                ],
+            );
         }
-
-        User::query()->updateOrCreate(
-            ['email' => $email],
-            [
-                'name' => $name,
-                'password' => $password,
-                'is_active' => true,
-                'email_verified_at' => now(),
-            ],
-        );
     }
 }
 
