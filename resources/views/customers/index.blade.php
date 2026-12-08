@@ -15,9 +15,9 @@
         <div class="space-y-2">
             @foreach ($customers as $cust)
                 <a href="{{ route('customers.index', ['customer_id' => $cust->id]) }}"
-                   class="block p-3 rounded-xl border transition {{ $selectedCustomerId === $cust->id ? 'border-[#2E75B6] bg-blue-50/50' : 'border-slate-200 hover:bg-slate-50' }}">
+                   class="block p-3 rounded-xl border transition {{ $selectedCustomerId === $cust->id ? 'border-[#0787A5] bg-blue-50/50' : 'border-slate-200 hover:bg-slate-50' }}">
                     <div class="flex items-center justify-between">
-                        <span class="text-xs font-mono font-semibold text-[#1F3864]">{{ $cust->customer_code }}</span>
+                        <span class="text-xs font-mono font-semibold text-[#182B72]">{{ $cust->customer_code }}</span>
                         <span class="text-xs text-slate-500">{{ $cust->stores_count }} store</span>
                     </div>
                     <div class="mt-0.5 text-sm font-medium text-slate-900">{{ $cust->name }}</div>
@@ -27,7 +27,7 @@
         </div>
 
         <div class="pt-4 border-t border-slate-200" x-data="{ open: false }">
-            <button type="button" @click="open = !open" class="text-xs font-semibold text-[#2E75B6] hover:underline cursor-pointer">
+            <button type="button" @click="open = !open" class="text-xs font-semibold text-[#0787A5] hover:underline cursor-pointer">
                 + Tambah Customer Baru
             </button>
             <form x-show="open" x-transition method="POST" action="{{ route('customers.store') }}" class="mt-3 space-y-3" style="display: none;">
@@ -39,7 +39,7 @@
                     <input type="text" name="master_sheet_name" placeholder="Nama Sheet Master" required class="rounded-xl border border-slate-300 px-3 py-2 text-xs">
                 </div>
                 <textarea name="address" rows="2" placeholder="Alamat (opsional)" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs"></textarea>
-                <button type="submit" class="w-full py-2 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] text-white text-xs font-semibold cursor-pointer">
+                <button type="submit" class="w-full py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-xs font-semibold cursor-pointer">
                     Simpan Customer
                 </button>
             </form>
@@ -61,7 +61,7 @@
             </form>
 
             <div x-data="{ open: false }">
-                <button type="button" @click="open = !open" class="px-3.5 py-2 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] text-white text-xs font-semibold cursor-pointer">
+                <button type="button" @click="open = !open" class="px-3.5 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-xs font-semibold cursor-pointer">
                     + Tambah Store
                 </button>
                 <div x-show="open" x-transition class="fixed inset-0 z-50 bg-slate-900/50 flex items-center justify-center p-4" style="display: none;">
@@ -103,7 +103,7 @@
                             </div>
                             <div class="pt-2 flex justify-end gap-2">
                                 <button type="button" @click="open = false" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-medium">Batal</button>
-                                <button type="submit" class="px-4 py-2 rounded-xl bg-[#1F3864] text-white text-xs font-semibold cursor-pointer">Simpan Store</button>
+                                <button type="submit" class="px-4 py-2 rounded-xl bg-[#182B72] text-white text-xs font-semibold cursor-pointer">Simpan Store</button>
                             </div>
                         </form>
                     </div>
@@ -125,7 +125,7 @@
                 <tbody class="divide-y divide-slate-100">
                     @forelse ($stores as $store)
                         <tr class="hover:bg-slate-50">
-                            <td class="px-4 py-3 text-xs font-semibold text-[#1F3864]">{{ $store->customer->short_name }}</td>
+                            <td class="px-4 py-3 text-xs font-semibold text-[#182B72]">{{ $store->customer->short_name }}</td>
                             <td class="px-4 py-3 font-mono font-semibold text-slate-900">
                                 {{ $store->store_code }}
                                 @if ($store->alias_codes)

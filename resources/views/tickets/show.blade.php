@@ -6,9 +6,9 @@
 @section('content')
 <div class="space-y-6">
     <div class="flex flex-wrap items-center justify-between gap-3">
-        <a href="{{ route('tickets.index') }}" class="text-sm text-slate-600 hover:text-[#1F3864]">&larr; Kembali ke Data Tiket</a>
+        <a href="{{ route('tickets.index') }}" class="text-sm text-slate-600 hover:text-[#182B72]">&larr; Kembali ke Data Tiket</a>
         <div class="flex items-center gap-2">
-            <a href="{{ route('tickets.edit', $ticket) }}" class="px-4 py-2 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] text-white text-xs font-semibold">Edit & Validasi Tiket</a>
+            <a href="{{ route('tickets.edit', $ticket) }}" class="px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-xs font-semibold">Edit & Validasi Tiket</a>
             <form method="POST" action="{{ route('tickets.destroy', $ticket) }}" onsubmit="return confirm('Hapus tiket ini secara permanen?')">
                 @csrf
                 @method('DELETE')
@@ -48,7 +48,7 @@
                     <dt class="text-xs text-slate-500">Kategori & Status SLA</dt>
                     <dd class="flex flex-wrap items-center gap-2 mt-0.5">
                         <span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-100 text-slate-800">{{ $ticket->category?->name ?? 'Belum Dikategorikan' }}</span>
-                        <span class="px-2 py-0.5 rounded text-xs font-semibold {{ $ticket->is_sla_eligible ? 'bg-blue-50 text-[#2E75B6]' : 'bg-slate-100 text-slate-500' }}">
+                        <span class="px-2 py-0.5 rounded text-xs font-semibold {{ $ticket->is_sla_eligible ? 'bg-blue-50 text-[#0787A5]' : 'bg-slate-100 text-slate-500' }}">
                             {{ $ticket->is_sla_eligible ? 'SLA Eligible' : 'Non-SLA' }}
                         </span>
                     </dd>

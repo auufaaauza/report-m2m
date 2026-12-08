@@ -36,7 +36,7 @@
                 <option value="valid" @selected($filters['validation_status'] === 'valid')>Valid</option>
                 <option value="needs_validation" @selected($filters['validation_status'] === 'needs_validation')>Perlu Validasi</option>
             </select>
-            <button type="submit" class="px-4 py-2 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] text-white text-sm font-medium cursor-pointer">
+            <button type="submit" class="px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-medium cursor-pointer">
                 Filter
             </button>
         </div>
@@ -44,7 +44,7 @@
         @if (array_filter($filters))
             <div class="sm:col-span-2 lg:col-span-6 flex flex-wrap items-center justify-between text-xs text-slate-500 pt-1">
                 <span>Menampilkan hasil filter aktif ({{ $tickets->total() }} tiket).</span>
-                <a href="{{ route('tickets.index') }}" class="text-[#2E75B6] hover:underline font-medium">Reset Filter</a>
+                <a href="{{ route('tickets.index') }}" class="text-[#0787A5] hover:underline font-medium">Reset Filter</a>
             </div>
         @endif
     </form>
@@ -52,7 +52,7 @@
     <form id="bulkEditSelectionForm" method="POST" action="{{ route('tickets.bulk-edit') }}" class="px-5 py-3 border-b border-slate-200 flex items-center justify-between gap-3">
         @csrf
         <p class="text-xs text-slate-500">Pilih tiket pada halaman ini untuk mengedit beberapa baris sekaligus (maksimal 100 tiket).</p>
-        <button type="submit" class="shrink-0 px-4 py-2 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] text-white text-sm font-medium disabled:opacity-50 cursor-pointer" onclick="return document.querySelectorAll('.ticket-bulk-select:checked').length > 0 || (alert('Pilih setidaknya satu tiket.'), false)">
+        <button type="submit" class="shrink-0 px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-medium disabled:opacity-50 cursor-pointer" onclick="return document.querySelectorAll('.ticket-bulk-select:checked').length > 0 || (alert('Pilih setidaknya satu tiket.'), false)">
             Edit Pilihan
         </button>
     </form>
@@ -63,13 +63,13 @@
                 <tr>
                     <th class="px-4 py-3 text-left font-semibold"><input type="checkbox" aria-label="Pilih semua tiket pada halaman ini" onclick="document.querySelectorAll('.ticket-bulk-select').forEach((checkbox) => checkbox.checked = this.checked)"></th>
                     <th class="px-4 py-3 text-left font-semibold">
-                        <a href="{{ route('tickets.index', array_merge(request()->query(), ['sort' => 'ticket_number', 'direction' => $filters['sort'] === 'ticket_number' && $filters['direction'] === 'asc' ? 'desc' : 'asc'])) }}" class="hover:text-[#1F3864]">
+                        <a href="{{ route('tickets.index', array_merge(request()->query(), ['sort' => 'ticket_number', 'direction' => $filters['sort'] === 'ticket_number' && $filters['direction'] === 'asc' ? 'desc' : 'asc'])) }}" class="hover:text-[#182B72]">
                             No Tiket
                         </a>
                     </th>
                     <th class="px-4 py-3 text-left font-semibold">Customer</th>
                     <th class="px-4 py-3 text-left font-semibold">
-                        <a href="{{ route('tickets.index', array_merge(request()->query(), ['sort' => 'started_at', 'direction' => $filters['sort'] === 'started_at' && $filters['direction'] === 'asc' ? 'desc' : 'asc'])) }}" class="hover:text-[#1F3864]">
+                        <a href="{{ route('tickets.index', array_merge(request()->query(), ['sort' => 'started_at', 'direction' => $filters['sort'] === 'started_at' && $filters['direction'] === 'asc' ? 'desc' : 'asc'])) }}" class="hover:text-[#182B72]">
                             Tanggal Mulai
                         </a>
                     </th>
@@ -77,7 +77,7 @@
                     <th class="px-4 py-3 text-left font-semibold">Masalah & Penyelesaian</th>
                     <th class="px-4 py-3 text-left font-semibold">Kategori & SLA</th>
                     <th class="px-4 py-3 text-right font-semibold">
-                        <a href="{{ route('tickets.index', array_merge(request()->query(), ['sort' => 'duration_minutes', 'direction' => $filters['sort'] === 'duration_minutes' && $filters['direction'] === 'asc' ? 'desc' : 'asc'])) }}" class="hover:text-[#1F3864]">
+                        <a href="{{ route('tickets.index', array_merge(request()->query(), ['sort' => 'duration_minutes', 'direction' => $filters['sort'] === 'duration_minutes' && $filters['direction'] === 'asc' ? 'desc' : 'asc'])) }}" class="hover:text-[#182B72]">
                             Durasi
                         </a>
                     </th>
@@ -89,10 +89,10 @@
                     <tr class="hover:bg-slate-50">
                         <td class="px-4 py-3"><input class="ticket-bulk-select rounded border-slate-300" type="checkbox" form="bulkEditSelectionForm" name="ticket_ids[]" value="{{ $ticket->id }}" aria-label="Pilih tiket {{ $ticket->ticket_number }}"></td>
                         <td class="px-4 py-3 font-mono font-semibold text-slate-900 whitespace-nowrap">
-                            <a href="{{ route('tickets.show', $ticket) }}" class="text-[#2E75B6] hover:underline">{{ $ticket->ticket_number }}</a>
+                            <a href="{{ route('tickets.show', $ticket) }}" class="text-[#0787A5] hover:underline">{{ $ticket->ticket_number }}</a>
                             <span class="block text-[11px] font-sans font-normal text-slate-400">Hal. {{ $ticket->source_page }}</span>
                         </td>
-                        <td class="px-4 py-3 text-xs font-semibold text-[#1F3864]">{{ $ticket->customer?->short_name ?? '-' }}</td>
+                        <td class="px-4 py-3 text-xs font-semibold text-[#182B72]">{{ $ticket->customer?->short_name ?? '-' }}</td>
                         <td class="px-4 py-3 text-slate-700 whitespace-nowrap">
                             {{ $ticket->started_at->format('d M Y') }}
                             <span class="block text-[11px] text-slate-400">{{ $ticket->started_at->format('H:i:s') }}</span>
@@ -119,7 +119,7 @@
                             @endif
                             <div class="flex items-center gap-1">
                                 @if ($ticket->is_sla_eligible)
-                                    <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-blue-50 text-[#2E75B6]">SLA</span>
+                                    <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-blue-50 text-[#0787A5]">SLA</span>
                                 @else
                                     <span class="px-1.5 py-0.5 rounded text-[10px] font-medium bg-slate-100 text-slate-500">Non-SLA</span>
                                 @endif
@@ -133,7 +133,7 @@
                         </td>
                         <td class="px-4 py-3 text-right whitespace-nowrap space-x-2 text-xs">
                             <a href="{{ route('tickets.show', $ticket) }}" class="text-slate-600 hover:underline">Detail</a>
-                            <a href="{{ route('tickets.edit', $ticket) }}" class="text-[#2E75B6] hover:underline font-medium">Edit</a>
+                            <a href="{{ route('tickets.edit', $ticket) }}" class="text-[#0787A5] hover:underline font-medium">Edit</a>
                             <form method="POST" action="{{ route('tickets.destroy', $ticket) }}" class="inline" onsubmit="return confirm('Hapus tiket {{ $ticket->ticket_number }}?')">
                                 @csrf
                                 @method('DELETE')

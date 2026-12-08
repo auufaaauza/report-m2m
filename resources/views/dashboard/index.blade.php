@@ -64,7 +64,7 @@
             </select>
         </div>
         <div class="flex gap-2">
-            <button type="submit" class="flex-1 py-2 px-4 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] text-white text-sm font-semibold transition cursor-pointer">
+            <button type="submit" class="flex-1 py-2 px-4 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-semibold transition cursor-pointer">
                 Terapkan
             </button>
             <a href="{{ route('dashboard') }}" class="py-2 px-3 rounded-xl border border-slate-300 text-sm text-slate-700 hover:bg-slate-50">
@@ -76,10 +76,10 @@
 
 <!-- KPI Cards -->
 <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
-    <a href="{{ route('tickets.index', $ticketBaseParams) }}" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 hover:border-[#2E75B6] transition block">
+    <a href="{{ route('tickets.index', $ticketBaseParams) }}" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 hover:border-[#0787A5] transition block">
         <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Total Tiket</div>
         <div class="mt-2 flex items-baseline justify-between">
-            <span class="text-3xl font-bold text-[#1F3864]">{{ number_format($kpi['total_tickets']) }}</span>
+            <span class="text-3xl font-bold text-[#182B72]">{{ number_format($kpi['total_tickets']) }}</span>
             <span class="text-xs text-slate-500">Rata-rata {{ number_format($kpi['avg_tickets_per_day'], 1) }} tiket/hari</span>
         </div>
         <div class="mt-2 text-xs text-slate-500">
@@ -88,10 +88,10 @@
         </div>
     </a>
 
-    <a href="{{ route('tickets.index', array_merge($ticketBaseParams, ['sla' => 'eligible'])) }}" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 hover:border-[#2E75B6] transition block">
+    <a href="{{ route('tickets.index', array_merge($ticketBaseParams, ['sla' => 'eligible'])) }}" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 hover:border-[#0787A5] transition block">
         <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Tiket Gangguan (SLA Eligible)</div>
         <div class="mt-2 flex items-baseline justify-between">
-            <span class="text-3xl font-bold text-[#2E75B6]">{{ number_format($kpi['sla_eligible_tickets']) }}</span>
+            <span class="text-3xl font-bold text-[#0787A5]">{{ number_format($kpi['sla_eligible_tickets']) }}</span>
             <span class="text-xs font-semibold px-2 py-0.5 rounded-full {{ $kpi['sla_performance_percent'] >= 99 ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700' }}">
                 SLA {{ number_format($kpi['sla_performance_percent'], 2) }}%
             </span>
@@ -110,7 +110,7 @@
                 <div class="text-xs text-slate-500">{{ number_format($kpi['top_category']['count']) }} tiket ({{ $kpi['top_category']['percent'] }}%)</div>
             </div>
             @if ($kpi['top_category']['id'])
-                <a href="{{ route('tickets.index', array_merge($ticketBaseParams, ['category_id' => $kpi['top_category']['id']])) }}" class="text-xs text-[#2E75B6] hover:underline font-medium">Drill-down</a>
+                <a href="{{ route('tickets.index', array_merge($ticketBaseParams, ['category_id' => $kpi['top_category']['id']])) }}" class="text-xs text-[#0787A5] hover:underline font-medium">Drill-down</a>
             @endif
         </div>
         <div class="pt-2 border-t border-slate-100 flex items-start justify-between gap-2">
@@ -120,7 +120,7 @@
                 <div class="text-xs text-slate-500">{{ number_format($kpi['top_store']['count']) }} tiket</div>
             </div>
             @if (!empty($kpi['top_store']['store_id']))
-                <a href="{{ route('tickets.index', array_merge($ticketBaseParams, ['store_id' => $kpi['top_store']['store_id']])) }}" class="text-xs text-[#2E75B6] hover:underline font-medium shrink-0">Drill-down</a>
+                <a href="{{ route('tickets.index', array_merge($ticketBaseParams, ['store_id' => $kpi['top_store']['store_id']])) }}" class="text-xs text-[#0787A5] hover:underline font-medium shrink-0">Drill-down</a>
             @endif
         </div>
     </div>
@@ -131,7 +131,7 @@
     <div class="flex flex-wrap items-center gap-2">
         @foreach ($analysis['categories'] as $catRow)
             <a href="{{ $catRow['id'] ? route('tickets.index', array_merge($ticketBaseParams, ['category_id' => $catRow['id']])) : route('tickets.index', $ticketBaseParams) }}"
-               class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-200 hover:border-[#2E75B6] text-xs transition">
+               class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-200 hover:border-[#0787A5] text-xs transition">
                 <span class="w-2.5 h-2.5 rounded-full" style="background-color: {{ $catRow['color'] }}"></span>
                 <span class="font-medium text-slate-700">{{ $catRow['name'] }}</span>
                 <span class="font-bold text-slate-900">{{ $catRow['count'] }}</span>
@@ -145,7 +145,7 @@
             Lihat Laporan Web
         </a>
         @if ($filters['customer_id'])
-            <a href="{{ route('reports.export', $ticketBaseParams) }}" class="px-3.5 py-2 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] text-white text-xs font-semibold">
+            <a href="{{ route('reports.export', $ticketBaseParams) }}" class="px-3.5 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-xs font-semibold">
                 Export Excel (.xlsx)
             </a>
         @endif
@@ -156,7 +156,7 @@
     <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-12 text-center">
         <div class="text-base font-semibold text-slate-700">Belum ada data tiket untuk periode & filter ini</div>
         <p class="mt-1 text-sm text-slate-500">Unggah laporan PDF bulanan di menu Import PDF atau ubah filter bulan/tahun/customer di atas.</p>
-        <a href="{{ route('imports.index') }}" class="mt-4 inline-flex px-4 py-2 rounded-xl bg-[#1F3864] text-white text-sm font-semibold">
+        <a href="{{ route('imports.index') }}" class="mt-4 inline-flex px-4 py-2 rounded-xl bg-[#182B72] text-white text-sm font-semibold">
             Upload PDF Sekarang
         </a>
     </div>
@@ -281,7 +281,7 @@ document.addEventListener('DOMContentLoaded', () => {
             datasets: [{
                 label: 'Jumlah Tiket',
                 data: weeks.map(w => w.count),
-                backgroundColor: '#2E75B6',
+                backgroundColor: '#0787A5',
                 borderRadius: 6
             }]
         },
@@ -321,7 +321,7 @@ document.addEventListener('DOMContentLoaded', () => {
             datasets: [{
                 label: 'Jumlah Tiket',
                 data: recurringStores.map(s => s.count),
-                backgroundColor: '#1F3864',
+                backgroundColor: '#182B72',
                 borderRadius: 6
             }]
         },
@@ -361,7 +361,7 @@ document.addEventListener('DOMContentLoaded', () => {
             datasets: [{
                 label: 'Tiket Harian',
                 data: daily.map(d => d.count),
-                backgroundColor: '#2E75B6',
+                backgroundColor: '#0787A5',
                 borderRadius: 4
             }]
         },

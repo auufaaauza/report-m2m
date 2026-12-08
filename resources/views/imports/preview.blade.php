@@ -82,7 +82,7 @@
     <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
         <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
             <div>
-                <div class="text-xs font-semibold uppercase tracking-wider text-[#2E75B6]">{{ $importHistory->original_filename }}</div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-[#0787A5]">{{ $importHistory->original_filename }}</div>
                 <h2 class="mt-1 text-lg font-bold text-slate-900">
                     {{ $metadata['customer_name'] ?? 'Customer belum teridentifikasi' }}
                     <span class="text-sm font-mono font-normal text-slate-500">({{ $metadata['customer_code'] ?? '-' }})</span>
@@ -97,7 +97,7 @@
 
             <div class="flex flex-wrap items-center gap-2 text-xs">
                 <button type="button" @click="filterMode = 'all'"
-                        :class="filterMode === 'all' ? 'bg-[#1F3864] text-white' : 'bg-slate-100 text-slate-700'"
+                        :class="filterMode === 'all' ? 'bg-[#182B72] text-white' : 'bg-slate-100 text-slate-700'"
                         class="px-3 py-1.5 rounded-lg font-medium cursor-pointer">
                     Semua ({{ count($rows) }})
                 </button>
@@ -137,7 +137,7 @@
                 <button
                     type="submit"
                     :disabled="submitting"
-                    class="px-5 py-2.5 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] disabled:opacity-60 text-white text-sm font-semibold transition cursor-pointer"
+                    class="px-5 py-2.5 rounded-xl bg-[#182B72] hover:bg-[#0787A5] disabled:opacity-60 text-white text-sm font-semibold transition cursor-pointer"
                 >
                     <span x-text="submitting ? 'Menyimpan...' : 'Simpan Permanen ke Database'"></span>
                 </button>
@@ -163,7 +163,7 @@
     <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
         <div class="overflow-x-auto">
             <table class="min-w-full divide-y divide-slate-200 text-xs">
-                <thead class="bg-[#1F3864] text-white uppercase">
+                <thead class="bg-[#182B72] text-white uppercase">
                     <tr>
                         <th class="px-3 py-3 text-left">Skip</th>
                         <th class="px-3 py-3 text-left">No / Tiket / Hal</th>
@@ -216,7 +216,7 @@
                                     @endforeach
                                 </select>
                                 <label class="inline-flex items-center gap-1.5 text-[11px] text-slate-700">
-                                    <input type="checkbox" x-model="row.is_sla_eligible" class="rounded border-slate-300 text-[#1F3864]">
+                                    <input type="checkbox" x-model="row.is_sla_eligible" class="rounded border-slate-300 text-[#182B72]">
                                     <span>Hitung SLA</span>
                                 </label>
                                 <div x-show="row.validation_notes" x-text="row.validation_notes" class="text-[10px] text-amber-700 leading-tight"></div>

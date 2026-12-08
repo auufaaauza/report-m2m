@@ -18,14 +18,14 @@
                 <div class="grid grid-cols-2 gap-3">
                     <div>
                         <label class="block text-xs font-medium text-slate-700 mb-1">Warna Grafik</label>
-                        <input type="color" name="color" value="#2E75B6" class="h-9 w-full rounded-lg border border-slate-300 cursor-pointer">
+                        <input type="color" name="color" value="#0787A5" class="h-9 w-full rounded-lg border border-slate-300 cursor-pointer">
                     </div>
                     <div>
                         <label class="block text-xs font-medium text-slate-700 mb-1">Urutan</label>
                         <input type="number" name="sort_order" value="10" min="1" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
                     </div>
                 </div>
-                <button type="submit" class="w-full py-2 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] text-white text-xs font-semibold cursor-pointer">
+                <button type="submit" class="w-full py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-xs font-semibold cursor-pointer">
                     Tambah Kategori
                 </button>
             </form>
@@ -62,7 +62,7 @@
                         <input type="number" name="priority" value="50" min="1" max="999" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
                     </div>
                 </div>
-                <button type="submit" class="w-full py-2 rounded-xl bg-[#2E75B6] hover:bg-[#1F3864] text-white text-xs font-semibold cursor-pointer">
+                <button type="submit" class="w-full py-2 rounded-xl bg-[#0787A5] hover:bg-[#182B72] text-white text-xs font-semibold cursor-pointer">
                     Simpan Aturan Keyword
                 </button>
             </form>

@@ -21,13 +21,13 @@
         </div>
         <div class="flex gap-2">
             <a href="{{ route('tickets.index') }}" class="rounded-xl border border-slate-300 px-4 py-2 text-sm text-slate-700 hover:bg-slate-50">Batal</a>
-            <button type="submit" class="rounded-xl bg-[#1F3864] px-4 py-2 text-sm font-semibold text-white hover:bg-[#2E75B6]">Simpan Semua Perubahan</button>
+            <button type="submit" class="rounded-xl bg-[#182B72] px-4 py-2 text-sm font-semibold text-white hover:bg-[#0787A5]">Simpan Semua Perubahan</button>
         </div>
     </div>
 
     <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
         <table class="min-w-[1500px] divide-y divide-slate-200 text-xs">
-            <thead class="bg-[#1F3864] text-left uppercase text-white">
+            <thead class="bg-[#182B72] text-left uppercase text-white">
                 <tr>
                     <th class="px-3 py-3">Tiket / Customer</th>
                     <th class="px-3 py-3">Tanggal & Durasi</th>
@@ -101,7 +101,7 @@
     </div>
 
     <div class="flex justify-end">
-        <button type="submit" class="rounded-xl bg-[#1F3864] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#2E75B6]">Simpan Semua Perubahan</button>
+        <button type="submit" class="rounded-xl bg-[#182B72] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#0787A5]">Simpan Semua Perubahan</button>
     </div>
 </form>
 @endsection

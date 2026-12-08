@@ -17,8 +17,8 @@
 
             <div>
                 <label class="block text-xs font-medium text-slate-700 mb-1.5">File Laporan SLA (PDF, maks. 20 MB)</label>
-                <label class="flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-slate-300 bg-slate-50/70 p-6 text-center cursor-pointer hover:border-[#2E75B6] hover:bg-blue-50/30 transition">
-                    <svg class="w-8 h-8 text-[#2E75B6] mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <label class="flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-slate-300 bg-slate-50/70 p-6 text-center cursor-pointer hover:border-[#0787A5] hover:bg-blue-50/30 transition">
+                    <svg class="w-8 h-8 text-[#0787A5] mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/>
                     </svg>
                     <span class="text-sm font-medium text-slate-700" x-text="fileName || 'Pilih file PDF dari komputer'"></span>
@@ -47,7 +47,7 @@
             <button
                 type="submit"
                 :disabled="submitting"
-                class="w-full py-2.5 px-4 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] disabled:opacity-60 text-white text-sm font-semibold transition flex items-center justify-center gap-2 cursor-pointer"
+                class="w-full py-2.5 px-4 rounded-xl bg-[#182B72] hover:bg-[#0787A5] disabled:opacity-60 text-white text-sm font-semibold transition flex items-center justify-center gap-2 cursor-pointer"
             >
                 <svg x-show="submitting" class="animate-spin w-4 h-4" fill="none" viewBox="0 0 24 24" style="display: none;">
                     <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
@@ -112,9 +112,9 @@
                             </td>
                             <td class="px-4 py-3.5 text-right whitespace-nowrap">
                                 @if ($history->status === 'preview')
-                                    <a href="{{ route('imports.preview', $history) }}" class="text-xs font-semibold text-[#2E75B6] hover:underline">Lanjut Preview</a>
+                                    <a href="{{ route('imports.preview', $history) }}" class="text-xs font-semibold text-[#0787A5] hover:underline">Lanjut Preview</a>
                                 @elseif ($history->monthlyReport)
-                                    <a href="{{ route('reports.index', ['customer_id' => $history->customer_id, 'month' => $history->monthlyReport->period_month, 'year' => $history->monthlyReport->period_year]) }}" class="text-xs font-semibold text-[#1F3864] hover:underline">Lihat Laporan</a>
+                                    <a href="{{ route('reports.index', ['customer_id' => $history->customer_id, 'month' => $history->monthlyReport->period_month, 'year' => $history->monthlyReport->period_year]) }}" class="text-xs font-semibold text-[#182B72] hover:underline">Lihat Laporan</a>
                                 @endif
                             </td>
                         </tr>

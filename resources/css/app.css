@@ -7,3 +7,23 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+@layer base {
+    body {
+        font-feature-settings: 'ss01' on;
+    }
+
+    input:not([type='checkbox']):not([type='radio']):not([type='color']),
+    select,
+    textarea {
+        transition: border-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: 2px solid transparent;
+        border-color: #0787a5;
+        box-shadow: 0 0 0 3px rgb(7 135 165 / 12%);
+    }
+}

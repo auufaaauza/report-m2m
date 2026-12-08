@@ -71,7 +71,7 @@
                     <div x-cloak x-show="storeResultsOpen && !hasNoStore && storeSearch.trim().length >= 2" class="absolute z-20 mt-1 max-h-64 w-full overflow-y-auto rounded-xl border border-slate-200 bg-white py-1 shadow-lg">
                         <template x-for="store in filteredStores" :key="store.id">
                             <button type="button" @mousedown.prevent="selectStore(store)" class="block w-full px-3 py-2 text-left text-sm hover:bg-blue-50">
-                                <span class="font-mono font-semibold text-[#1F3864]" x-text="store.code"></span>
+                                <span class="font-mono font-semibold text-[#182B72]" x-text="store.code"></span>
                                 <span class="ml-2 text-slate-700" x-text="store.name"></span>
                             </button>
                         </template>
@@ -91,7 +91,7 @@
             <div class="flex items-end pb-2">
                 <label class="inline-flex items-center gap-2 text-sm text-slate-700 cursor-pointer">
                     <input type="hidden" name="has_no_store" value="0">
-                    <input type="checkbox" name="has_no_store" value="1" x-model="hasNoStore" @change="markNoStore()" class="rounded border-slate-300 text-[#1F3864]">
+                    <input type="checkbox" name="has_no_store" value="1" x-model="hasNoStore" @change="markNoStore()" class="rounded border-slate-300 text-[#182B72]">
                     <span>Tandai tidak memiliki informasi store (-)</span>
                 </label>
             </div>
@@ -130,7 +130,7 @@
             <div class="flex items-end pb-2">
                 <label class="inline-flex items-center gap-2 text-sm text-slate-700 cursor-pointer">
                     <input type="hidden" name="is_sla_eligible" value="0">
-                    <input type="checkbox" name="is_sla_eligible" value="1" @checked(old('is_sla_eligible', $ticket->is_sla_eligible)) class="rounded border-slate-300 text-[#1F3864]">
+                    <input type="checkbox" name="is_sla_eligible" value="1" @checked(old('is_sla_eligible', $ticket->is_sla_eligible)) class="rounded border-slate-300 text-[#182B72]">
                     <span>Hitung dalam SLA</span>
                 </label>
             </div>
@@ -170,7 +170,7 @@
         </div>
 
         <div class="pt-3 flex items-center gap-3">
-            <button type="submit" class="px-5 py-2 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] text-white text-sm font-semibold cursor-pointer">
+            <button type="submit" class="px-5 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-semibold cursor-pointer">
                 Simpan Perubahan
             </button>
             <a href="{{ route('tickets.show', $ticket) }}" class="px-4 py-2 rounded-xl border border-slate-300 text-sm text-slate-700 hover:bg-slate-50">

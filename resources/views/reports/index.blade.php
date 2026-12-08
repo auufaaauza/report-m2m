@@ -48,7 +48,7 @@
 
         @if ($customer)
             <a href="{{ route('reports.export', ['customer_id' => $customer->id, 'month' => $filters['month'], 'year' => $filters['year']]) }}"
-               class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#1F3864] hover:bg-[#2E75B6] text-white text-sm font-semibold transition shrink-0">
+               class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-semibold transition shrink-0">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
                 </svg>
@@ -60,22 +60,22 @@
     <!-- Sheet Tabs (Mirroring Workbook Worksheets) -->
     <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-2">
         <button type="button" @click="tab = 'ringkasan'"
-                :class="tab === 'ringkasan' ? 'bg-[#1F3864] text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'"
+                :class="tab === 'ringkasan' ? 'bg-[#182B72] text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'"
                 class="px-4 py-2 rounded-xl text-sm font-semibold cursor-pointer">
             1. Ringkasan
         </button>
         <button type="button" @click="tab = 'analisis'"
-                :class="tab === 'analisis' ? 'bg-[#1F3864] text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'"
+                :class="tab === 'analisis' ? 'bg-[#182B72] text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'"
                 class="px-4 py-2 rounded-xl text-sm font-semibold cursor-pointer">
             2. Analisis
         </button>
         <button type="button" @click="tab = 'detail'"
-                :class="tab === 'detail' ? 'bg-[#1F3864] text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'"
+                :class="tab === 'detail' ? 'bg-[#182B72] text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'"
                 class="px-4 py-2 rounded-xl text-sm font-semibold cursor-pointer">
             3. Detail Tiket ({{ $analysis['tickets']->count() }})
         </button>
         <button type="button" @click="tab = 'master'"
-                :class="tab === 'master' ? 'bg-[#1F3864] text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'"
+                :class="tab === 'master' ? 'bg-[#182B72] text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'"
                 class="px-4 py-2 rounded-xl text-sm font-semibold cursor-pointer">
             4. {{ $customer?->master_sheet_name ?? 'Master Store' }} ({{ $masterStores->count() }})
         </button>
@@ -86,8 +86,8 @@
         <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-5">
             <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-slate-200 pb-4">
                 <div>
-                    <div class="text-xs font-bold uppercase tracking-wider text-[#2E75B6]">PT. Netciti Persada</div>
-                    <h2 class="text-xl font-bold text-[#1F3864] mt-1">LAPORAN PERFORMA LAYANAN</h2>
+                    <div class="text-xs font-bold uppercase tracking-wider text-[#0787A5]">PT. Netciti Persada</div>
+                    <h2 class="text-xl font-bold text-[#182B72] mt-1">LAPORAN PERFORMA LAYANAN</h2>
                     <div class="mt-2 text-sm text-slate-700 space-y-0.5">
                         <div>Customer ID: <strong class="font-mono">{{ $customer?->customer_code ?? '-' }}</strong></div>
                         <div>Customer: <strong>{{ $customer?->name ?? '-' }}</strong></div>
@@ -110,22 +110,22 @@
             <!-- 4 KPI Cards mirroring Excel Ringkasan -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                 <div class="rounded-xl bg-[#D9E2F3]/60 border border-blue-200 p-4 text-center">
-                    <div class="text-[11px] font-bold uppercase text-[#1F3864]">TOTAL TIKET</div>
+                    <div class="text-[11px] font-bold uppercase text-[#182B72]">TOTAL TIKET</div>
                     <div class="mt-1 text-2xl font-bold text-slate-900">{{ number_format($kpi['total_tickets']) }}</div>
                     <div class="mt-1 text-xs text-slate-600">Selama 1 Bulan</div>
                 </div>
                 <div class="rounded-xl bg-[#D9E2F3]/60 border border-blue-200 p-4 text-center">
-                    <div class="text-[11px] font-bold uppercase text-[#1F3864]">RATA-RATA TIKET / HARI</div>
+                    <div class="text-[11px] font-bold uppercase text-[#182B72]">RATA-RATA TIKET / HARI</div>
                     <div class="mt-1 text-2xl font-bold text-slate-900">{{ number_format($kpi['avg_tickets_per_day'], 1) }}</div>
                     <div class="mt-1 text-xs text-slate-600">Tiket/Hari Kalender</div>
                 </div>
                 <div class="rounded-xl bg-[#D9E2F3]/60 border border-blue-200 p-4 text-center">
-                    <div class="text-[11px] font-bold uppercase text-[#1F3864]">KATEGORI TERBANYAK</div>
+                    <div class="text-[11px] font-bold uppercase text-[#182B72]">KATEGORI TERBANYAK</div>
                     <div class="mt-1 text-lg font-bold text-slate-900 truncate">{{ $kpi['top_category']['name'] }}</div>
                     <div class="mt-1 text-xs text-slate-600">{{ $kpi['top_category']['count'] }} tiket ({{ $kpi['top_category']['percent'] }}%)</div>
                 </div>
                 <div class="rounded-xl bg-[#D9E2F3]/60 border border-blue-200 p-4 text-center">
-                    <div class="text-[11px] font-bold uppercase text-[#1F3864]">STORE TERBANYAK</div>
+                    <div class="text-[11px] font-bold uppercase text-[#182B72]">STORE TERBANYAK</div>
                     <div class="mt-1 text-sm font-bold text-slate-900 truncate" title="{{ $kpi['top_store']['name'] }}">{{ $kpi['top_store']['name'] }}</div>
                     <div class="mt-1 text-xs text-slate-600">{{ $kpi['top_store']['count'] }} Tiket</div>
                 </div>
@@ -157,7 +157,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
             <!-- 1. Kategori -->
             <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-                <div class="px-5 py-3 bg-[#1F3864] text-white text-sm font-semibold">1. Tiket per Kategori</div>
+                <div class="px-5 py-3 bg-[#182B72] text-white text-sm font-semibold">1. Tiket per Kategori</div>
                 <table class="min-w-full divide-y divide-slate-200 text-sm">
                     <thead class="bg-slate-50 text-xs uppercase text-slate-600">
                         <tr>
@@ -185,7 +185,7 @@
 
             <!-- 2. Mingguan -->
             <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-                <div class="px-5 py-3 bg-[#1F3864] text-white text-sm font-semibold">2. Tiket per Minggu</div>
+                <div class="px-5 py-3 bg-[#182B72] text-white text-sm font-semibold">2. Tiket per Minggu</div>
                 <table class="min-w-full divide-y divide-slate-200 text-sm">
                     <thead class="bg-slate-50 text-xs uppercase text-slate-600">
                         <tr>
@@ -219,7 +219,7 @@
 
             <!-- 3. Minggu x Kategori -->
             <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-x-auto">
-                <div class="px-5 py-3 bg-[#1F3864] text-white text-sm font-semibold">3. Tiket per Minggu menurut Kategori</div>
+                <div class="px-5 py-3 bg-[#182B72] text-white text-sm font-semibold">3. Tiket per Minggu menurut Kategori</div>
                 <table class="min-w-full divide-y divide-slate-200 text-sm">
                     <thead class="bg-slate-50 text-xs uppercase text-slate-600">
                         <tr>
@@ -246,7 +246,7 @@
 
             <!-- 4. Store -->
             <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-                <div class="px-5 py-3 bg-[#1F3864] text-white text-sm font-semibold">4. Tiket per Store</div>
+                <div class="px-5 py-3 bg-[#182B72] text-white text-sm font-semibold">4. Tiket per Store</div>
                 <div class="max-h-96 overflow-y-auto">
                     <table class="min-w-full divide-y divide-slate-200 text-xs">
                         <thead class="bg-slate-50 uppercase text-slate-600 sticky top-0">
@@ -273,7 +273,7 @@
 
             <!-- 5. Harian -->
             <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-                <div class="px-5 py-3 bg-[#1F3864] text-white text-sm font-semibold">5. Tiket per Hari</div>
+                <div class="px-5 py-3 bg-[#182B72] text-white text-sm font-semibold">5. Tiket per Hari</div>
                 <div class="max-h-96 overflow-y-auto">
                     <table class="min-w-full divide-y divide-slate-200 text-xs">
                         <thead class="bg-slate-50 uppercase text-slate-600 sticky top-0">
@@ -299,7 +299,7 @@
     <!-- TAB 3: DETAIL TIKET -->
     <div x-show="tab === 'detail'" style="display: none;" class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-x-auto">
         <table class="min-w-full divide-y divide-slate-200 text-xs">
-            <thead class="bg-[#1F3864] text-white uppercase">
+            <thead class="bg-[#182B72] text-white uppercase">
                 <tr>
                     <th class="px-3 py-3 text-left">No</th>
                     <th class="px-3 py-3 text-left">No Tiket</th>
@@ -327,7 +327,7 @@
                     <tr class="hover:bg-slate-50">
                         <td class="px-3 py-2.5">{{ $idx + 1 }}</td>
                         <td class="px-3 py-2.5 font-mono">
-                            <a href="{{ route('tickets.show', $t) }}" class="text-[#2E75B6] hover:underline">{{ $t->ticket_number }}</a>
+                            <a href="{{ route('tickets.show', $t) }}" class="text-[#0787A5] hover:underline">{{ $t->ticket_number }}</a>
                         </td>
                         <td class="px-3 py-2.5 whitespace-nowrap">{{ $t->started_at->format('d-M-Y') }}</td>
                         <td class="px-3 py-2.5 font-mono">{{ $t->has_no_store ? '-' : ($t->detected_store_code ?: '-') }}</td>
