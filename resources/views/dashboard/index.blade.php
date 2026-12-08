@@ -368,7 +368,28 @@ document.addEventListener('DOMContentLoaded', () => {
         options: {
             responsive: true,
             maintainAspectRatio: false,
-            scales: { y: { beginAtZero: true, ticks: { precision: 0 } } }
+            scales: {
+                x: {
+                    offset: true,
+                    ticks: {
+                        autoSkip: false,
+                        maxRotation: 0,
+                        minRotation: 0,
+                        callback: (_, index) => {
+                            const isFirstOrLastDay = index === 0 || index === daily.length - 1;
+                            return isFirstOrLastDay || index % 3 === 0 ? daily[index].short_label : '';
+                        }
+                    }
+                },
+                y: { beginAtZero: true, ticks: { precision: 0 } }
+            },
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        title: (items) => daily[items[0].dataIndex]?.short_label || ''
+                    }
+                }
+            }
         }
     });
 });
