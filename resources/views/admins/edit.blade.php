@@ -40,7 +40,7 @@
         </label>
 
         <div class="pt-3 flex items-center gap-3">
-            <button type="submit" class="px-5 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-semibold cursor-pointer">
+            <button type="submit" class="px-5 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-sm font-semibold cursor-pointer">
                 Perbarui Admin
             </button>
             <a href="{{ route('admins.index') }}" class="px-4 py-2 rounded-xl border border-slate-300 text-sm text-slate-700 hover:bg-slate-50">

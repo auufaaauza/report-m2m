@@ -47,7 +47,7 @@
             <button
                 type="submit"
                 :disabled="submitting"
-                class="w-full py-2.5 px-4 rounded-xl bg-[#182B72] hover:bg-[#0787A5] disabled:opacity-60 text-white text-sm font-semibold transition flex items-center justify-center gap-2 cursor-pointer"
+                class="w-full py-2.5 px-4 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary disabled:opacity-60 text-white text-sm font-semibold transition flex items-center justify-center gap-2 cursor-pointer"
             >
                 <svg x-show="submitting" class="animate-spin w-4 h-4" fill="none" viewBox="0 0 24 24" style="display: none;">
                     <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>

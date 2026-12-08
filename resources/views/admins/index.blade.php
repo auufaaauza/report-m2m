@@ -14,12 +14,12 @@
                 placeholder="Cari nama atau email admin..."
                 class="rounded-xl border border-slate-300 px-3.5 py-2 text-sm w-64 focus:border-[#0787A5] focus:outline-none"
             >
-            <button type="submit" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-medium">
+            <button type="submit" class="px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-sm font-medium">
                 Cari
             </button>
         </form>
 
-        <a href="{{ route('admins.create') }}" class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-medium transition">
+        <a href="{{ route('admins.create') }}" class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-sm font-medium transition">
             + Tambah Admin
         </a>
     </div>

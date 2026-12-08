@@ -36,7 +36,7 @@
                 <option value="valid" @selected($filters['validation_status'] === 'valid')>Valid</option>
                 <option value="needs_validation" @selected($filters['validation_status'] === 'needs_validation')>Perlu Validasi</option>
             </select>
-            <button type="submit" class="px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-medium cursor-pointer">
+            <button type="submit" class="px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-sm font-medium cursor-pointer">
                 Filter
             </button>
         </div>
@@ -52,7 +52,7 @@
     <form id="bulkEditSelectionForm" method="POST" action="{{ route('tickets.bulk-edit') }}" class="px-5 py-3 border-b border-slate-200 flex items-center justify-between gap-3">
         @csrf
         <p class="text-xs text-slate-500">Pilih tiket pada halaman ini untuk mengedit beberapa baris sekaligus (maksimal 100 tiket).</p>
-        <button type="submit" class="shrink-0 px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-medium disabled:opacity-50 cursor-pointer" onclick="return document.querySelectorAll('.ticket-bulk-select:checked').length > 0 || (alert('Pilih setidaknya satu tiket.'), false)">
+        <button type="submit" class="shrink-0 px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-sm font-medium disabled:opacity-50 cursor-pointer" onclick="return document.querySelectorAll('.ticket-bulk-select:checked').length > 0 || (alert('Pilih setidaknya satu tiket.'), false)">
             Edit Pilihan
         </button>
     </form>

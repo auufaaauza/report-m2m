@@ -27,3 +27,19 @@
         box-shadow: 0 0 0 3px rgb(7 135 165 / 12%);
     }
 }
+
+.btn-primary {
+    background-color: #182b72;
+    border: 1px solid #182b72;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #0787a5;
+    border-color: #0787a5;
+}
+
+.btn-primary:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}

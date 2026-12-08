@@ -40,7 +40,7 @@
                 </select>
             </div>
             <div class="flex items-end">
-                <button type="submit" class="w-full py-2 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold cursor-pointer">
+                <button type="submit" class="w-full py-2 px-4 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-sm font-semibold cursor-pointer">
                     Tampilkan di Web
                 </button>
             </div>
@@ -48,7 +48,7 @@
 
         @if ($customer)
             <a href="{{ route('reports.export', ['customer_id' => $customer->id, 'month' => $filters['month'], 'year' => $filters['year']]) }}"
-               class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-semibold transition shrink-0">
+               class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-sm font-semibold transition shrink-0">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
                 </svg>

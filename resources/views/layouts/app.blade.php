@@ -109,7 +109,7 @@
 
                 <div class="flex items-center gap-3">
                     <a href="{{ route('imports.index') }}"
-                       class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#182B72] hover:bg-[#0787A5] text-white text-xs font-medium transition">
+                       class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-xs font-medium transition">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
                         </svg>

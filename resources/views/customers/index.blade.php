@@ -39,7 +39,7 @@
                     <input type="text" name="master_sheet_name" placeholder="Nama Sheet Master" required class="rounded-xl border border-slate-300 px-3 py-2 text-xs">
                 </div>
                 <textarea name="address" rows="2" placeholder="Alamat (opsional)" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs"></textarea>
-                <button type="submit" class="w-full py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-xs font-semibold cursor-pointer">
+                <button type="submit" class="w-full py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-xs font-semibold cursor-pointer">
                     Simpan Customer
                 </button>
             </form>
@@ -57,11 +57,11 @@
                     @endforeach
                 </select>
                 <input type="text" name="search" value="{{ $search }}" placeholder="Cari kode/nama store..." class="rounded-xl border border-slate-300 px-3 py-2 text-sm">
-                <button type="submit" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-medium cursor-pointer">Filter</button>
+                <button type="submit" class="px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-sm font-medium cursor-pointer">Filter</button>
             </form>
 
             <div x-data="{ open: false }">
-                <button type="button" @click="open = !open" class="px-3.5 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-xs font-semibold cursor-pointer">
+                <button type="button" @click="open = !open" class="px-3.5 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-xs font-semibold cursor-pointer">
                     + Tambah Store
                 </button>
                 <div x-show="open" x-transition class="fixed inset-0 z-50 bg-slate-900/50 flex items-center justify-center p-4" style="display: none;">
@@ -103,7 +103,7 @@
                             </div>
                             <div class="pt-2 flex justify-end gap-2">
                                 <button type="button" @click="open = false" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-medium">Batal</button>
-                                <button type="submit" class="px-4 py-2 rounded-xl bg-[#182B72] text-white text-xs font-semibold cursor-pointer">Simpan Store</button>
+                                <button type="submit" class="px-4 py-2 rounded-xl bg-[#182B72] btn-primary text-white text-xs font-semibold cursor-pointer">Simpan Store</button>
                             </div>
                         </form>
                     </div>

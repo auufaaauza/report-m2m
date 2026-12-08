@@ -8,7 +8,7 @@
     <div class="flex flex-wrap items-center justify-between gap-3">
         <a href="{{ route('tickets.index') }}" class="text-sm text-slate-600 hover:text-[#182B72]">&larr; Kembali ke Data Tiket</a>
         <div class="flex items-center gap-2">
-            <a href="{{ route('tickets.edit', $ticket) }}" class="px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-xs font-semibold">Edit & Validasi Tiket</a>
+            <a href="{{ route('tickets.edit', $ticket) }}" class="px-4 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-xs font-semibold">Edit & Validasi Tiket</a>
             <form method="POST" action="{{ route('tickets.destroy', $ticket) }}" onsubmit="return confirm('Hapus tiket ini secara permanen?')">
                 @csrf
                 @method('DELETE')

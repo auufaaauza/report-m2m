@@ -64,7 +64,7 @@
             </select>
         </div>
         <div class="flex gap-2">
-            <button type="submit" class="flex-1 py-2 px-4 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-semibold transition cursor-pointer">
+            <button type="submit" class="flex-1 py-2 px-4 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-sm font-semibold transition cursor-pointer">
                 Terapkan
             </button>
             <a href="{{ route('dashboard') }}" class="py-2 px-3 rounded-xl border border-slate-300 text-sm text-slate-700 hover:bg-slate-50">
@@ -145,7 +145,7 @@
             Lihat Laporan Web
         </a>
         @if ($filters['customer_id'])
-            <a href="{{ route('reports.export', $ticketBaseParams) }}" class="px-3.5 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-xs font-semibold">
+            <a href="{{ route('reports.export', $ticketBaseParams) }}" class="px-3.5 py-2 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-xs font-semibold">
                 Export Excel (.xlsx)
             </a>
         @endif

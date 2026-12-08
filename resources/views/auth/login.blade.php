@@ -54,7 +54,7 @@
 
         <button
             type="submit"
-            class="w-full py-2.5 px-4 rounded-xl bg-[#182B72] hover:bg-[#0787A5] text-white text-sm font-semibold transition shadow-sm cursor-pointer"
+            class="w-full py-2.5 px-4 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary text-white text-sm font-semibold transition shadow-sm cursor-pointer"
         >
             Masuk ke Dashboard
         </button>

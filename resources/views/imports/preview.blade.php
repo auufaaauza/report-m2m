@@ -137,7 +137,7 @@
                 <button
                     type="submit"
                     :disabled="submitting"
-                    class="px-5 py-2.5 rounded-xl bg-[#182B72] hover:bg-[#0787A5] disabled:opacity-60 text-white text-sm font-semibold transition cursor-pointer"
+                    class="px-5 py-2.5 rounded-xl bg-[#182B72] hover:bg-[#0787A5] btn-primary disabled:opacity-60 text-white text-sm font-semibold transition cursor-pointer"
                 >
                     <span x-text="submitting ? 'Menyimpan...' : 'Simpan Permanen ke Database'"></span>
                 </button>
