@@ -25,7 +25,7 @@
         >
             <div class="h-20 px-5 flex items-center justify-between border-b border-slate-200">
                 <a href="{{ route('dashboard') }}" class="flex items-center">
-                    <img src="{{ asset('storage/netciti-logo.png') }}" alt="Netciti Persada" class="h-12 w-auto object-contain">
+                    <img src="{{ asset('storage/netciti-logo.png') }}" alt="Netciti Persada" class="h-8 max-w-40 w-auto object-contain">
                 </a>
                 <button type="button" @click="sidebarOpen = false" class="lg:hidden text-slate-500 hover:text-slate-900 p-1">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
