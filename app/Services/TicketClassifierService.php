@@ -68,22 +68,34 @@ class TicketClassifierService
             || str_contains($allLower, 'add booster')
             || str_contains($allLower, 'add boost');
 
+        $isIntermittentKeyword = str_contains($allLower, 'bad signal')
+            || str_contains($allLower, 'bad siignal')
+            || str_contains($allLower, 'intermit')
+            || str_contains($allLower, 'putus nyambung')
+            || str_contains($allLower, 'putus-nyambung')
+            || str_contains($allLower, 'signal unstable')
+            || str_contains($allLower, 'sinyal tidak stabil');
+
         $isOutageKeyword = str_contains($allLower, 'down')
             || str_contains($allLower, 'offline')
             || str_contains($allLower, 'no signal')
-            || str_contains($allLower, 'los signal')
-            || str_contains($allLower, 'bad signal')
-            || str_contains($allLower, 'bad siignal')
+            || preg_match('/\\blos\\b/u', $allLower) === 1
             || str_contains($allLower, 'lost connection')
+            || str_contains($allLower, 'internet putus')
+            || str_contains($allLower, 'putus')
+            || str_contains($allLower, 'koneksi terputus')
             || str_contains($allLower, 'no internet')
             || str_contains($allLower, 'totally unavailable')
-            || str_contains($allLower, 'intermit')
             || str_contains($allLower, 'mati total');
 
-        $isSlaEligible = $duration > 0 && ! $isNonSlaKeyword && $isOutageKeyword;
+        $isSlaEligible = $duration > 0 && ! $isNonSlaKeyword && ! $isIntermittentKeyword && $isOutageKeyword;
         $slaNote = $isSlaEligible
             ? 'Totally unavailable / gangguan layanan terhitung SLA'
-            : ($duration === 0 ? 'Durasi 0 menit (non-SLA)' : 'Non-outage / pengecualian SLA (perlu konfirmasi jika gangguan)');
+            : ($duration === 0
+                ? 'Durasi 0 menit (non-SLA)'
+                : ($isIntermittentKeyword
+                    ? 'Gangguan intermiten / bad signal (non-SLA)'
+                    : 'Non-outage / pengecualian SLA (perlu konfirmasi jika gangguan)'));
 
         $notes = [];
         if ($parseError) {
@@ -99,7 +111,7 @@ class TicketClassifierService
         return [
             'category_id' => $matchedCategoryId,
             'category_name' => $matchedCategoryName,
-            'problem_summary' => $this->summarizeProblem($problem, $reason),
+            'problem_summary' => $this->summarizeProblem($problem, $reason, $solution),
             'solution_summary' => $this->summarizeSolution($solution),
             'is_sla_eligible' => $isSlaEligible,
             'sla_classification_note' => $slaNote,
@@ -125,7 +137,7 @@ class TicketClassifierService
         return $this->cachedRules;
     }
 
-    private function summarizeProblem(string $problem, string $reason): string
+    private function summarizeProblem(string $problem, string $reason, string $solution): string
     {
         $cleanProblem = preg_replace('/\b(?:PIC|CP|Sumber|Source)\s*[:;]?\s*.*$/im', '', $problem) ?? $problem;
         $cleanProblem = trim((string) preg_replace('/\s+/', ' ', $cleanProblem));
@@ -136,6 +148,23 @@ class TicketClassifierService
         }
 
         $combined = $cleanProblem !== '' ? $cleanProblem : $cleanReason;
+        $quotaContext = mb_strtolower(implode(' ', [$problem, $reason, $solution]));
+        $quotaKeywords = [
+            'penambahan kuota',
+            'tambah kuota',
+            'perpanjang masa kuota',
+            'perpanjangan kuota',
+            'add booster',
+            'add boost',
+            'top up kuota',
+            'inject kuota',
+            'kuota bulanan',
+        ];
+        $isQuotaAddition = collect($quotaKeywords)->contains(fn (string $keyword): bool => str_contains($quotaContext, $keyword));
+
+        if ($isQuotaAddition) {
+            $combined = 'Penambahan kuota' . ($combined !== '' ? ": {$combined}" : '');
+        }
 
         return $combined !== '' ? mb_strimwidth($combined, 0, 220, '...') : '-';
     }

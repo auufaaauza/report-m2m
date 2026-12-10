@@ -18,12 +18,19 @@ class TicketController extends Controller
 {
     public function index(Request $request): View
     {
+        $dateFilters = $request->validate([
+            'date_from' => ['nullable', 'date'],
+            'date_to' => ['nullable', 'date', 'after_or_equal:date_from'],
+        ]);
         $search = trim((string) $request->query('search', ''));
+        $reason = trim((string) $request->query('reason', ''));
         $customerId = $request->integer('customer_id') ?: null;
         $categoryId = $request->integer('category_id') ?: null;
         $storeId = $request->integer('store_id') ?: null;
         $month = $request->integer('month') ?: null;
         $year = $request->integer('year') ?: null;
+        $dateFrom = $dateFilters['date_from'] ?? null;
+        $dateTo = $dateFilters['date_to'] ?? null;
         $validationStatus = $request->query('validation_status');
         $slaFilter = $request->query('sla');
         $noStoreFilter = $request->boolean('has_no_store');
@@ -50,10 +57,13 @@ class TicketController extends Controller
                     $rq->where('period_month', $month)->where('period_year', $year);
                 });
             })
+            ->when($dateFrom, fn ($q) => $q->whereDate('started_at', '>=', $dateFrom))
+            ->when($dateTo, fn ($q) => $q->whereDate('started_at', '<=', $dateTo))
             ->when(in_array($validationStatus, ['valid', 'needs_validation'], true), fn ($q) => $q->where('validation_status', $validationStatus))
             ->when($slaFilter === 'eligible', fn ($q) => $q->where('is_sla_eligible', true))
             ->when($slaFilter === 'non_sla', fn ($q) => $q->where('is_sla_eligible', false))
             ->when($noStoreFilter, fn ($q) => $q->where('has_no_store', true))
+            ->when($reason !== '', fn ($q) => $q->where('raw_reason', 'like', "%{$reason}%"))
             ->when($search !== '', function ($q) use ($search): void {
                 $q->where(function ($sub) use ($search): void {
                     $sub->where('ticket_number', 'like', "%{$search}%")
@@ -77,11 +87,14 @@ class TicketController extends Controller
                 ->get(),
             'filters' => [
                 'search' => $search,
+                'reason' => $reason,
                 'customer_id' => $customerId,
                 'category_id' => $categoryId,
                 'store_id' => $storeId,
                 'month' => $month,
                 'year' => $year,
+                'date_from' => $dateFrom,
+                'date_to' => $dateTo,
                 'validation_status' => $validationStatus,
                 'sla' => $slaFilter,
                 'has_no_store' => $noStoreFilter,

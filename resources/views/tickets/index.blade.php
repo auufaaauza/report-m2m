@@ -8,6 +8,8 @@
     <form method="GET" action="{{ route('tickets.index') }}" class="p-5 border-b border-slate-200 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3">
         <input type="text" name="search" value="{{ $filters['search'] }}" placeholder="Cari no tiket / store / masalah..."
                class="rounded-xl border border-slate-300 px-3 py-2 text-sm lg:col-span-2">
+        <input type="text" name="reason" value="{{ $filters['reason'] }}" placeholder="Filter berdasarkan alasan / reasoning..."
+               class="rounded-xl border border-slate-300 px-3 py-2 text-sm">
 
         <select name="customer_id" class="rounded-xl border border-slate-300 px-3 py-2 text-sm">
             <option value="">Semua Customer</option>
@@ -30,6 +32,29 @@
             @endforeach
         </select>
 
+        <label class="text-xs text-slate-600">Mulai tanggal
+            <input type="date" name="date_from" value="{{ $filters['date_from'] }}" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
+        </label>
+        <label class="text-xs text-slate-600">Sampai tanggal
+            <input type="date" name="date_to" value="{{ $filters['date_to'] }}" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
+        </label>
+
+        <select name="sla" class="rounded-xl border border-slate-300 px-3 py-2 text-sm">
+            <option value="">Semua SLA</option>
+            <option value="eligible" @selected($filters['sla'] === 'eligible')>Masuk SLA</option>
+            <option value="non_sla" @selected($filters['sla'] === 'non_sla')>Di luar SLA</option>
+        </select>
+
+        <select name="sort" class="rounded-xl border border-slate-300 px-3 py-2 text-sm">
+            <option value="started_at" @selected($filters['sort'] === 'started_at')>Urutkan: Tanggal</option>
+            <option value="duration_minutes" @selected($filters['sort'] === 'duration_minutes')>Urutkan: Durasi SLA</option>
+            <option value="ticket_number" @selected($filters['sort'] === 'ticket_number')>Urutkan: No. Tiket</option>
+        </select>
+        <select name="direction" class="rounded-xl border border-slate-300 px-3 py-2 text-sm">
+            <option value="desc" @selected($filters['direction'] === 'desc')>Tertinggi / terbaru</option>
+            <option value="asc" @selected($filters['direction'] === 'asc')>Terendah / paling awal</option>
+        </select>
+
         <div class="flex gap-2">
             <select name="validation_status" class="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-sm">
                 <option value="">Semua Status</option>
@@ -48,6 +73,12 @@
             </div>
         @endif
     </form>
+
+    <div class="mx-5 my-4 rounded-xl border border-blue-100 bg-blue-50 p-4 text-sm text-slate-700">
+        <p class="font-semibold text-[#182B72]">Panduan SLA</p>
+        <p class="mt-1">Masuk SLA: internet down/offline, putus total, no signal atau LOS. Di luar SLA: bad signal, sinyal tidak stabil, dan putus-nyambung/intermiten.</p>
+        <p class="mt-1 text-xs text-slate-600">Rekomendasi: ukur waktu sejak gangguan terkonfirmasi sampai layanan pulih, tetapkan target respons dan pemulihan per tingkat dampak, lalu tinjau tiket berdurasi terlama secara berkala. Periksa ulang klasifikasi otomatis sebelum rekap resmi.</p>
+    </div>
 
     <form id="bulkEditSelectionForm" method="POST" action="{{ route('tickets.bulk-edit') }}" class="px-5 py-3 border-b border-slate-200 flex items-center justify-between gap-3">
         @csrf
