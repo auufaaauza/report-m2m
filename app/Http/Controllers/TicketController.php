@@ -25,6 +25,7 @@ class TicketController extends Controller
         $search = trim((string) $request->query('search', ''));
         $reason = trim((string) $request->query('reason', ''));
         $customerId = $request->integer('customer_id') ?: null;
+        $uncategorizedFilter = $request->query('category_id') === 'uncategorized';
         $categoryId = $request->integer('category_id') ?: null;
         $storeId = $request->integer('store_id') ?: null;
         $month = $request->integer('month') ?: null;
@@ -34,8 +35,28 @@ class TicketController extends Controller
         $validationStatus = $request->query('validation_status');
         $slaFilter = $request->query('sla');
         $noStoreFilter = $request->boolean('has_no_store');
+        $sortChoices = [
+            'duration_desc' => ['duration_minutes', 'desc'],
+            'duration_asc' => ['duration_minutes', 'asc'],
+            'started_at_desc' => ['started_at', 'desc'],
+            'started_at_asc' => ['started_at', 'asc'],
+            'ticket_number_asc' => ['ticket_number', 'asc'],
+        ];
+        $sortChoice = (string) $request->query('sort_choice', '');
         $sort = (string) $request->query('sort', 'started_at');
         $direction = strtolower((string) $request->query('direction', 'desc')) === 'asc' ? 'asc' : 'desc';
+
+        if (isset($sortChoices[$sortChoice])) {
+            [$sort, $direction] = $sortChoices[$sortChoice];
+        } else {
+            $sortChoice = match ([$sort, $direction]) {
+                ['duration_minutes', 'desc'] => 'duration_desc',
+                ['duration_minutes', 'asc'] => 'duration_asc',
+                ['started_at', 'asc'] => 'started_at_asc',
+                ['ticket_number', 'asc'] => 'ticket_number_asc',
+                default => 'started_at_desc',
+            };
+        }
 
         $allowedSorts = ['ticket_number', 'started_at', 'duration_minutes', 'detected_store_code', 'validation_status'];
         if (! in_array($sort, $allowedSorts, true)) {
@@ -45,7 +66,8 @@ class TicketController extends Controller
         $tickets = Ticket::query()
             ->with(['customer', 'category', 'primaryStore', 'monthlyReport'])
             ->when($customerId !== null, fn ($q) => $q->where('customer_id', $customerId))
-            ->when($categoryId !== null, fn ($q) => $q->where('category_id', $categoryId))
+            ->when($uncategorizedFilter, fn ($q) => $q->whereNull('category_id'))
+            ->when(! $uncategorizedFilter && $categoryId !== null, fn ($q) => $q->where('category_id', $categoryId))
             ->when($storeId !== null, function ($q) use ($storeId): void {
                 $q->where(function ($sub) use ($storeId): void {
                     $sub->where('primary_store_id', $storeId)
@@ -74,6 +96,8 @@ class TicketController extends Controller
                 });
             })
             ->orderBy($sort, $direction)
+            ->when($sort !== 'started_at', fn ($q) => $q->orderBy('started_at', 'desc'))
+            ->orderBy('id', 'asc')
             ->paginate(25)
             ->withQueryString();
 
@@ -89,7 +113,7 @@ class TicketController extends Controller
                 'search' => $search,
                 'reason' => $reason,
                 'customer_id' => $customerId,
-                'category_id' => $categoryId,
+                'category_id' => $uncategorizedFilter ? 'uncategorized' : $categoryId,
                 'store_id' => $storeId,
                 'month' => $month,
                 'year' => $year,
@@ -100,6 +124,7 @@ class TicketController extends Controller
                 'has_no_store' => $noStoreFilter,
                 'sort' => $sort,
                 'direction' => $direction,
+                'sort_choice' => $sortChoice,
             ],
         ]);
     }

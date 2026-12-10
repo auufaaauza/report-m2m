@@ -163,7 +163,10 @@ class TicketClassifierService
         $isQuotaAddition = collect($quotaKeywords)->contains(fn (string $keyword): bool => str_contains($quotaContext, $keyword));
 
         if ($isQuotaAddition) {
-            $combined = 'Penambahan kuota' . ($combined !== '' ? ": {$combined}" : '');
+            $quotaAmount = preg_match('/(?<![\\p{L}\\p{N}])(\\d+(?:[.,]\\d+)?)\\s*(?:gb|gigabytes?|giga\\s*bytes?)(?![\\p{L}])/iu', $quotaContext, $matches) === 1
+                ? str_replace(',', '.', $matches[1]) . ' GB'
+                : 'jumlah tidak tercantum';
+            $combined = "Penambahan kuota {$quotaAmount}" . ($combined !== '' ? ": {$combined}" : '');
         }
 
         return $combined !== '' ? mb_strimwidth($combined, 0, 220, '...') : '-';
